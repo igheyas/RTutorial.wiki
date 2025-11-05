@@ -26,6 +26,17 @@ In history tab you can see what command you have given in the recent past,
 In Environment tab of R studio we can see whatever variable we initialise:
 <img width="1482" height="948" alt="image" src="https://github.com/user-attachments/assets/fffb6367-311d-4c7e-b1a7-64bfbfc76db2" />
 
-For example, here in console window, I have initiallised variable a and I can see it in environment window.
+For example, here in console window, I have initialised variable a and I can see it in environment window.
 
+
+<img width="2876" height="1720" alt="image" src="https://github.com/user-attachments/assets/9cd51ab2-fee3-44a1-92d7-a133c64e5526" />
+
+In addition, R studio has different place of plotting and different place for help (see below) which is not in R GUI:
+<img width="1570" height="1026" alt="image" src="https://github.com/user-attachments/assets/d6f796ba-0ac0-4eba-9251-3c7584cb7017" />
+
+If you want to know about something you have just type it in the console with question mark and you will see all the possible information in your R studio.
+R GUI can also do that but it is less interactive. See below: R GUI has thrown me out of R to another website:
+<img width="1376" height="1098" alt="image" src="https://github.com/user-attachments/assets/2a42e256-568a-4193-8eca-8d1c2091a0b9" />
+
+<img width="1468" height="964" alt="image" src="https://github.com/user-attachments/assets/24f8102f-02b6-43b2-80fe-abebcfebec26" />
 
