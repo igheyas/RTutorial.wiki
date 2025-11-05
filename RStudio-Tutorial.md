@@ -35,8 +35,9 @@ In addition, R studio has different place of plotting and different place for he
 <img width="1570" height="1026" alt="image" src="https://github.com/user-attachments/assets/d6f796ba-0ac0-4eba-9251-3c7584cb7017" />
 
 If you want to know about something you have just type it in the console with question mark and you will see all the possible information in your R studio.
+<img width="1468" height="964" alt="image" src="https://github.com/user-attachments/assets/24f8102f-02b6-43b2-80fe-abebcfebec26" />
 R GUI can also do that but it is less interactive. See below: R GUI has thrown me out of R to another website:
 <img width="1376" height="1098" alt="image" src="https://github.com/user-attachments/assets/2a42e256-568a-4193-8eca-8d1c2091a0b9" />
 
-<img width="1468" height="964" alt="image" src="https://github.com/user-attachments/assets/24f8102f-02b6-43b2-80fe-abebcfebec26" />
+Time:12:09
 
