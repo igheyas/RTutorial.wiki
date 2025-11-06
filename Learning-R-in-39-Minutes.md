@@ -31,6 +31,12 @@ Now we will talk about different types of operators:
 
 <img width="2360" height="1054" alt="image" src="https://github.com/user-attachments/assets/94f527b5-8497-4ce9-9bed-a40a81924db0" />
 
+There are various types of operators but we will start with Assignment Operators. With this type of operator, we can assign a value to a variable or to a particular function. 
+We can assign value with three ways.
+First using = sign.
+<img width="236" height="170" alt="image" src="https://github.com/user-attachments/assets/78596aad-dc67-4a16-bf13-3bee90ec01a3" />
+
+Second using '<-' (less than and hyphen) sign: 
 
 Time:8:41
 
