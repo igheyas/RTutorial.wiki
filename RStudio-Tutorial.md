@@ -39,5 +39,47 @@ If you want to know about something you have just type it in the console with qu
 R GUI can also do that but it is less interactive. See below: R GUI has thrown me out of R to another website:
 <img width="1376" height="1098" alt="image" src="https://github.com/user-attachments/assets/2a42e256-568a-4193-8eca-8d1c2091a0b9" />
 
-Time:12:09
+Another important feature of R studio is that if you want you can use command line by going Tools>Shell
+
+See here we are actually opening up the shell version of R below:
+<img width="1662" height="816" alt="image" src="https://github.com/user-attachments/assets/5e4206f0-bc72-40c4-ab10-34e2f1d3a670" />
+
+So what we can do in R studio, we can do all of that from command line. So it is giving me option of running up command line application as well.
+In R studio there are lots of options of customising the look and feel of RStudio.
+
+One of the difference is that RGUI has only one bin to work on whereas Rstudio has four bins to work on. 
+The top layer is supposed to be used for only scripting:
+<img width="852" height="472" alt="image" src="https://github.com/user-attachments/assets/d2bfa0ed-c65d-47f7-a597-3db7d774f915" />
+
+In bottom left 'console' bin you can write Command:
+<img width="1550" height="924" alt="image" src="https://github.com/user-attachments/assets/af206787-dfb0-4024-a6e9-143d91d3cd2b" />
+The top left pane is the editor pane: where you can write script (many lines together and then run it).
+The bottom left pane you write one line and see the result.
+ 
+<img width="1686" height="884" alt="image" src="https://github.com/user-attachments/assets/29c2991d-2694-4777-a7a4-a6a7eaeae8b0" />
+
+In top right pane, we can see the datasets:
+<img width="1634" height="872" alt="image" src="https://github.com/user-attachments/assets/04075eab-36a8-4bf3-a531-e0adf2551e65" />
+
+In R GUI, we can see the data in following way:
+<img width="1556" height="892" alt="image" src="https://github.com/user-attachments/assets/ff26c25a-5f6a-46dd-b6c5-0b2e95d3ae53" />
+
+It shows automatically --no dragging or anything. 
+
+In R we can actually view the dataset with viewing command:
+<img width="1678" height="856" alt="image" src="https://github.com/user-attachments/assets/12ba5e5f-defb-4562-a92e-37298ebfd4a1" />
+
+In R GUI, I can see:
+<img width="1462" height="932" alt="image" src="https://github.com/user-attachments/assets/fa26d42a-da36-4fbb-9a29-ee380d8561c7" />
+
+Now let's give a plot command in RStudio:
+<img width="1666" height="920" alt="image" src="https://github.com/user-attachments/assets/bb908c60-1746-4848-b820-f31533330878" />
+
+Plots can be seen in bottom right bin:
+<img width="1656" height="876" alt="image" src="https://github.com/user-attachments/assets/5b55a351-56ab-4542-b756-2020f9f5564c" />
+<img width="1678" height="842" alt="image" src="https://github.com/user-attachments/assets/50ea2c8e-373d-40fe-a4bd-73eaa06ebed3" />
+
+See above we can save the images in PDF etc.
+
+
 
