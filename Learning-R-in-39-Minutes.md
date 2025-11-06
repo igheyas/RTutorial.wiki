@@ -31,5 +31,6 @@ Now we will talk about different types of operators:
 
 <img width="2360" height="1054" alt="image" src="https://github.com/user-attachments/assets/94f527b5-8497-4ce9-9bed-a40a81924db0" />
 
+
 Time:8:41
 
