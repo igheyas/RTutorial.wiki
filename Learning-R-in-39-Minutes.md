@@ -43,6 +43,15 @@ Third assign operator is '->' (hyphen and then greater than) sign. In this opera
 
 <img width="276" height="208" alt="image" src="https://github.com/user-attachments/assets/c5f958bd-b548-4e2c-8dcd-7b0dd1fd8fbc" />
 
+After assignment operator we have arithmetic operators (addition, subtraction, multiplication and division)
+We will now see the examples of each operator.
+For that we will first create two variables:
+num1=10
+num2=20
 
-Time:10:16
+<img width="420" height="448" alt="image" src="https://github.com/user-attachments/assets/44066ed1-9dc0-41e7-8318-91acf5f80bc1" />
+
+After arithmetic operators, we have relational operators:
+< (less than),> (greater than), == (equal to), != (not equal to) 
+Time:12:17
 
