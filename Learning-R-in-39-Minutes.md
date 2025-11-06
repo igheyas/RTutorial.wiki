@@ -27,3 +27,9 @@ Remember Logical variable values: TRUE and FALSE--all should be capital letters.
 
 <img width="336" height="106" alt="image" src="https://github.com/user-attachments/assets/81111ac4-7d1d-4cd8-97ce-fdbda703936b" />
 
+Now we will talk about different types of operators:
+
+<img width="2360" height="1054" alt="image" src="https://github.com/user-attachments/assets/94f527b5-8497-4ce9-9bed-a40a81924db0" />
+
+Time:8:41
+
