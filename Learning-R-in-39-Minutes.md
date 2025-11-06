@@ -16,6 +16,14 @@ class(a)
 
 <img width="278" height="78" alt="image" src="https://github.com/user-attachments/assets/0c5c8e65-ea26-4277-b295-87bece8accee" />
 
-Time:7:11
+<img width="430" height="200" alt="image" src="https://github.com/user-attachments/assets/28bee955-9d4f-4afa-a41b-46bb59f2fd49" />
 
+So class of variable mainly depends on the type of values you stored in it. 
+
+<img width="322" height="132" alt="image" src="https://github.com/user-attachments/assets/e7169dd8-031b-48e1-ab3d-f2289fcf7aa8" />
+
+
+Remember Logical variable values: TRUE and FALSE--all should be capital letters.
+
+<img width="336" height="106" alt="image" src="https://github.com/user-attachments/assets/81111ac4-7d1d-4cd8-97ce-fdbda703936b" />
 
