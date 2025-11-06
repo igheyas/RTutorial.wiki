@@ -37,6 +37,12 @@ First using = sign.
 <img width="236" height="170" alt="image" src="https://github.com/user-attachments/assets/78596aad-dc67-4a16-bf13-3bee90ec01a3" />
 
 Second using '<-' (less than and hyphen) sign: 
+<img width="224" height="166" alt="image" src="https://github.com/user-attachments/assets/9b07b686-ad92-43e5-b39e-394f60fdcbbe" />
 
-Time:8:41
+Third assign operator is '->' (hyphen and then greater than) sign. In this operator the value comes first and then the variable name: 
+
+<img width="276" height="208" alt="image" src="https://github.com/user-attachments/assets/c5f958bd-b548-4e2c-8dcd-7b0dd1fd8fbc" />
+
+
+Time:10:16
 
