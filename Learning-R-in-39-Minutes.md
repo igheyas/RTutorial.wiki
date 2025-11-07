@@ -64,5 +64,17 @@ log1=TRUE
 log2=FALSE
 
 There are two logical operators: 1) & (and) and 2)!(or)
-Time:12:17
+& operators required two operands to be true. For example:
+log1 & log2---this will return TRUE if both variables' values are true otherwise return FALSE.
+
+<img width="490" height="296" alt="image" src="https://github.com/user-attachments/assets/1813a1ed-628a-4122-8625-bdc429016af6" />
+
+In contrast, | --this operator retuns TRUE value if any of the operand's value is TRUE, otherwise return FALSE.
+
+<img width="444" height="410" alt="image" src="https://github.com/user-attachments/assets/6719de84-8f64-4d7d-93b8-92114136771f" />
+
+Now we come to the main part of the R:
+<img width="1862" height="1026" alt="image" src="https://github.com/user-attachments/assets/3f3d756d-aab7-4740-9054-6cdce99eb2dd" />
+
+Time:16:34
 
