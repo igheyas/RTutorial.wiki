@@ -91,6 +91,19 @@ Now let's create a logical vector:
 <img width="554" height="166" alt="image" src="https://github.com/user-attachments/assets/74d23b6d-5d5f-4da0-9318-ffda833e7131" />
 Now let's do something interesting. Create a vector containing both numeric and logical values.
 
+Now let's create a vector with both numeric and logical values
+<img width="540" height="192" alt="image" src="https://github.com/user-attachments/assets/31faafad-96ea-45ad-bf81-bf1f4b404007" />
 
-Time:18:55
+<img width="1286" height="262" alt="image" src="https://github.com/user-attachments/assets/33318311-7c3d-4bce-907e-a86424a3b68d" />
+
+If you see the vector with numeric and logical value has been executed--but R has represented logical values in numbers TRUE=1 and FALSE=0. But it did not execute vector with numeric and character values. Sorry we got error because we wrote 'cc' instead of 'c'
+<img width="738" height="152" alt="image" src="https://github.com/user-attachments/assets/d63458e7-6140-4769-924e-0424855ebdee" />
+now see that R has considered all values as string or character values. So vector can only take homogenous values.
+Just to be sure let's check class and it says character:
+<img width="778" height="240" alt="image" src="https://github.com/user-attachments/assets/da8722fc-daeb-4443-8ed4-1a84de145648" />
+
+Now if we put in a vector all types of variable values--all are considered characters:
+<img width="948" height="240" alt="image" src="https://github.com/user-attachments/assets/84a00953-beb6-450d-847e-14d1da17699f" />
+
+Time:21:37
 
