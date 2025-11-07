@@ -16,6 +16,7 @@ class(a)
 
 <img width="278" height="78" alt="image" src="https://github.com/user-attachments/assets/0c5c8e65-ea26-4277-b295-87bece8accee" />
 
+
 <img width="430" height="200" alt="image" src="https://github.com/user-attachments/assets/28bee955-9d4f-4afa-a41b-46bb59f2fd49" />
 
 So class of variable mainly depends on the type of values you stored in it. 
@@ -53,5 +54,15 @@ num2=20
 
 After arithmetic operators, we have relational operators:
 < (less than),> (greater than), == (equal to), != (not equal to) 
+<img width="426" height="542" alt="image" src="https://github.com/user-attachments/assets/e2c70201-c95d-435a-8886-40aac0cae1bb" />
+
+Now we can check these relations like the above code.
+
+Now we will work with logical operators:
+To work with logical operators we will create two logical variables:
+log1=TRUE
+log2=FALSE
+
+There are two logical operators: 1) & (and) and 2)!(or)
 Time:12:17
 
