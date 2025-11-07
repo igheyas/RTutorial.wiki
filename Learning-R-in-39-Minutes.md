@@ -76,5 +76,21 @@ In contrast, | --this operator retuns TRUE value if any of the operand's value i
 Now we come to the main part of the R:
 <img width="1862" height="1026" alt="image" src="https://github.com/user-attachments/assets/3f3d756d-aab7-4740-9054-6cdce99eb2dd" />
 
-Time:16:34
+Now we will talk about different types of data structures:
+
+The simplest data structure in R is vector. vector is a linear homogenous data structure. Now it is a linear structure because it has only one row or column and it is homogenous because it can only hold one type of data.
+To create a vector, we have to give 'c' --which means combined.
+<img width="376" height="110" alt="image" src="https://github.com/user-attachments/assets/a3cf72a9-73b5-4d8f-8838-ad7563b88838" />
+
+if we check class of it to see what type of data it stores:
+<img width="290" height="84" alt="image" src="https://github.com/user-attachments/assets/a85c77cc-6f56-44e7-bcd9-4e041b75dc11" />
+Now we can create a character vector:
+<img width="616" height="126" alt="image" src="https://github.com/user-attachments/assets/5a171347-81b1-43b5-bab4-171e106c2a54" />
+<img width="342" height="118" alt="image" src="https://github.com/user-attachments/assets/a9290488-2c21-4e0a-95ec-97342aa871c9" />
+Now let's create a logical vector:
+<img width="554" height="166" alt="image" src="https://github.com/user-attachments/assets/74d23b6d-5d5f-4da0-9318-ffda833e7131" />
+Now let's do something interesting. Create a vector containing both numeric and logical values.
+
+
+Time:18:55
 
