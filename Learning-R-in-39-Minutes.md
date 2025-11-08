@@ -105,5 +105,8 @@ Just to be sure let's check class and it says character:
 Now if we put in a vector all types of variable values--all are considered characters:
 <img width="948" height="240" alt="image" src="https://github.com/user-attachments/assets/84a00953-beb6-450d-847e-14d1da17699f" />
 
+Now we will try to extract some individual element from this vector. Say we want to extract the second element from the vector:
+
+
 Time:21:37
 
