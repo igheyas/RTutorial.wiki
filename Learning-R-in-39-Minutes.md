@@ -15,6 +15,10 @@ Now you can find what type of variable it is by typing
 class(a)
 
 <img width="278" height="78" alt="image" src="https://github.com/user-attachments/assets/0c5c8e65-ea26-4277-b295-87bece8accee" />
+To extract a value from a vector--we need index number of the element. In R, index number starts from 1. We have to put the index number inside a square bracket '[]'
+
+<img width="678" height="222" alt="image" src="https://github.com/user-attachments/assets/06858a15-ab43-4c43-bf6a-dd0bc765ecc1" />
+
 
 
 <img width="430" height="200" alt="image" src="https://github.com/user-attachments/assets/28bee955-9d4f-4afa-a41b-46bb59f2fd49" />
