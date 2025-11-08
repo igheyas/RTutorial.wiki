@@ -110,7 +110,13 @@ Now if we put in a vector all types of variable values--all are considered chara
 <img width="948" height="240" alt="image" src="https://github.com/user-attachments/assets/84a00953-beb6-450d-847e-14d1da17699f" />
 
 Now we will try to extract some individual element from this vector. Say we want to extract the second element from the vector:
+<img width="786" height="294" alt="image" src="https://github.com/user-attachments/assets/e48d3981-a584-44a0-ab51-8ba8bcd82425" />
+To extract a range of values from a vector 
+<img width="706" height="392" alt="image" src="https://github.com/user-attachments/assets/59607f09-921d-4e74-b2c6-1218a389db55" />
+
+To extract random values from the vector:
+<img width="384" height="162" alt="image" src="https://github.com/user-attachments/assets/e940d449-54d1-4482-ad5b-921075ae4d4b" />
 
 
-Time:21:37
+Time:24:38
 
