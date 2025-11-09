@@ -136,5 +136,5 @@ To do that we will have to write the list name:l2 and then double brace--inside 
 
 Now we will talk about multi-dimensional data structure--first we will talk about 'Matrix'.
 
-Time:24:38
+Time:28:58
 
