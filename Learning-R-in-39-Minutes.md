@@ -117,6 +117,24 @@ To extract a range of values from a vector
 To extract random values from the vector:
 <img width="384" height="162" alt="image" src="https://github.com/user-attachments/assets/e940d449-54d1-4482-ad5b-921075ae4d4b" />
 
+<img width="646" height="242" alt="image" src="https://github.com/user-attachments/assets/fcb17d01-f618-4e07-be34-6e5a7f70e055" />
+So linear data structure means when data are present in one dimension and homogenous data structure means when there are only one types of data.
+
+So we will head to the second data structure which is List. List is a non-linear non-homogenous data structure. List can contain numeric value, character value and logical value and it's individual item will retain its data type.  so let's create our first list and give it name l1. to create list we need to use list function like below
+l1= list(1,"Rain",TRUE)
+<img width="678" height="424" alt="image" src="https://github.com/user-attachments/assets/f051e27c-727a-4dbd-a385-deb5af50bc94" />
+
+If we check class, we get list and when I print l1, we can see all elements have retain its data type.
+Now we can check the class of individual element by keeping the index inside the double square bracket:
+<img width="568" height="196" alt="image" src="https://github.com/user-attachments/assets/0e9915ca-c108-4e02-bd2c-7bb526a63e2c" />
+<img width="326" height="266" alt="image" src="https://github.com/user-attachments/assets/31e79938-5b80-492e-8345-023a147401a0" />
+Now let's create another list with three vectors: first vector contain only numeric values, 2nd vector contains only character values and the third vector contains only logical values. so first component is numeric vector, 2nd component is a character vector and the third component is a logical vector:
+l2=list(c(1,2,3),c("Runa","Ruma","Munni"),c(TRUE,FALSE,TRUE))
+Now let's extract some individual entities (say Munni) from the list l2--so this is the third elements of the second component.
+To do that we will have to write the list name:l2 and then double brace--inside which the component number and the another square bracket to put the index of the component:
+<img width="1118" height="148" alt="image" src="https://github.com/user-attachments/assets/4b76b3da-d4f7-4d58-bc70-f09d14c19d0a" />
+
+Now we will talk about multi-dimensional data structure--first we will talk about 'Matrix'.
 
 Time:24:38
 
