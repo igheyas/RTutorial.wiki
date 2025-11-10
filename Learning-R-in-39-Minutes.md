@@ -151,7 +151,8 @@ If you see above--that it is arranged column-wise--that is at first the first co
 
 ```R
 G=matrix(c(1,2,3,4,5,6,7,8),nrow=2,ncol=4,byrow=TRUE)
-``
+```
+
 <img width="978" height="230" alt="image" src="https://github.com/user-attachments/assets/46b10aa1-92c2-4e1e-b310-a5b35997e565" />
 
 To extract individual values from the matrix we have to put row index, followed by column index inside the square bracket:
