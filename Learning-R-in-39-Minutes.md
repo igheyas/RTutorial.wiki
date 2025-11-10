@@ -158,5 +158,21 @@ G=matrix(c(1,2,3,4,5,6,7,8),nrow=2,ncol=4,byrow=TRUE)
 To extract individual values from the matrix we have to put row index, followed by column index inside the square bracket:
 <img width="1082" height="296" alt="image" src="https://github.com/user-attachments/assets/8dbb7698-ce40-4225-9b32-684587890aed" />
 
-Time:31:34
+Now we will talk about the next type of data structure which is array. Array can be considered as the extension of Matrix. Matrix is a two-dimensional homogenous data structure whereas array is a multi-dimensional homogenous data structure.
+
+```python
+v1 <- c(1, 2, 3, 4, 5, 6)
+v2 <- c(7, 8, 9, 10, 11, 12)
+
+a1 <- array(c(v1, v2), dim = c(2, 3, 2))
+```
+In above, we created two numeric vectors and then combined them to create an array. Array is a stack of matrices. dim=c(2,3,2) means create an array that contains two matrices (see the last element) where each matrix with two rows and three columns. 
+
+<img width="808" height="464" alt="image" src="https://github.com/user-attachments/assets/fe5f3136-c4fc-4aa7-bdde-598971cdc019" />
+
+To extract individual elements: we have specify which matrix in third element and then which row and column of that matrix in first two elements:
+<img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/3961932e-eda4-4d61-b808-bc94134afa63" />
+
+Now we will head on next type of data structure
+Time:34:41
 
