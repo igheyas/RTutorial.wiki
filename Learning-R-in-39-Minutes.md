@@ -134,7 +134,28 @@ Now let's extract some individual entities (say Munni) from the list l2--so this
 To do that we will have to write the list name:l2 and then double brace--inside which the component number and the another square bracket to put the index of the component:
 <img width="1118" height="148" alt="image" src="https://github.com/user-attachments/assets/4b76b3da-d4f7-4d58-bc70-f09d14c19d0a" />
 
-Now we will talk about multi-dimensional data structure--first we will talk about 'Matrix'.
+Now we will talk about multi-dimensional data structure--first we will talk about 'Matrix'. Matrix is a two dimensional homogenous data structure consists of rows and columns. 
 
-Time:28:58
+To create a matrix we will use matrix function:
+G=matrix(c(1,2,3,4))
+So we have created an one dimensional matrix here
+<img width="580" height="322" alt="image" src="https://github.com/user-attachments/assets/560d4808-24f9-4751-a72b-15e9f1dc2263" />
+
+The above is not ideal we want matrix with rows and columns. Now you can convert an one dimensional matrix to a two dimensional matrix in the following way:
+```R
+G=matrix(c(1,2,3,4,5,6,7,8),nrow=2,ncol=4)
+```
+<img width="932" height="224" alt="image" src="https://github.com/user-attachments/assets/209337e9-6b17-4e0b-a5e1-bfe5431244cd" />
+
+If you see above--that it is arranged column-wise--that is at first the first column is created, then the second column is created , then the third column is created---now what will happen if we want to create the matrix row wise (that is first first row will be created, then the second row will be created...), to do that we have to set the 'byrow' attribute to zero:
+
+```R
+G=matrix(c(1,2,3,4,5,6,7,8),nrow=2,ncol=4,byrow=TRUE)
+``
+<img width="978" height="230" alt="image" src="https://github.com/user-attachments/assets/46b10aa1-92c2-4e1e-b310-a5b35997e565" />
+
+To extract individual values from the matrix we have to put row index, followed by column index inside the square bracket:
+<img width="1082" height="296" alt="image" src="https://github.com/user-attachments/assets/8dbb7698-ce40-4225-9b32-684587890aed" />
+
+Time:31:34
 
