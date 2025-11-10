@@ -173,6 +173,11 @@ In above, we created two numeric vectors and then combined them to create an arr
 To extract individual elements: we have specify which matrix in third element and then which row and column of that matrix in first two elements:
 <img width="440" height="200" alt="image" src="https://github.com/user-attachments/assets/3961932e-eda4-4d61-b808-bc94134afa63" />
 
-Now we will head on next type of data structure
-Time:34:41
+Now we will head on next type of data structure; Factor. Factor data structure holds categorical variables. 
+To create a factor we need to use factor function, we then use c meaning combined and then we create a character vector and we save them in colour object:
+<img width="808" height="174" alt="image" src="https://github.com/user-attachments/assets/796079e2-b2e2-4901-804f-d7c8ca49726e" />
+
+<img width="1042" height="192" alt="image" src="https://github.com/user-attachments/assets/737ceb41-997c-4b63-8f34-8eecffe12c2e" />
+See even if we give blue, red etc--multiple times--the category/level is always three unique values.
+Time:36.07
 
