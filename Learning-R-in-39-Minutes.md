@@ -179,5 +179,8 @@ To create a factor we need to use factor function, we then use c meaning combine
 
 <img width="1042" height="192" alt="image" src="https://github.com/user-attachments/assets/737ceb41-997c-4b63-8f34-8eecffe12c2e" />
 See even if we give blue, red etc--multiple times--the category/level is always three unique values.
+To select individual values from factor:
+<img width="1108" height="418" alt="image" src="https://github.com/user-attachments/assets/1372fce8-a37c-4a22-b5b4-7d0e711ee0a3" />
+
 Time:36.07
 
