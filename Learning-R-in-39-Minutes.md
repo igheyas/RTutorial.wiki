@@ -182,5 +182,33 @@ See even if we give blue, red etc--multiple times--the category/level is always 
 To select individual values from factor:
 <img width="1108" height="418" alt="image" src="https://github.com/user-attachments/assets/1372fce8-a37c-4a22-b5b4-7d0e711ee0a3" />
 
-Time:36.07
+You can see the levels or category always the unique values.
+
+The last data structure category is Dataframe. Dataframe is a two dimensional heterogenous data structure in the form of rows and columns. It is the most important data structure in R. You will use dataframe most of the time. so let's go ahead and actually create a dataframe. Data.frame function needs to be used to create a dataframe. We will create a dataframe with two columns: first column contains fruit names and second column contains cost (of the fruit).
+
+```r
+data.frame(fuit_name=c("Apple","Orange","Grape"),Fruit_cost=c(100,90,150))
+```
+
+<img width="1324" height="174" alt="image" src="https://github.com/user-attachments/assets/3ff7c25f-eed9-4390-8117-8dbba35a8b8f" />
+
+Now store the dataset in an object called "Fruit"
+
+<img width="1514" height="258" alt="image" src="https://github.com/user-attachments/assets/21d1b6ed-2815-422f-beae-06520b1ded23" />
+
+```r
+View(Fruit)
+```
+
+<img width="496" height="304" alt="image" src="https://github.com/user-attachments/assets/12536b1e-59f7-4c8f-8e3f-2736525e888a" />
+
+Now let's see how to extract a column. To do this we first write the name of the data frame followed by $ sign and column name
+
+<img width="1474" height="116" alt="image" src="https://github.com/user-attachments/assets/f2e64c81-3a66-40c5-947b-5d02dca75932" />
+
+So extract a column from a Dataframe is very simple--all you have to do is to write the dataframename followed by dollar sign and then the column name.
+
+<img width="2122" height="1142" alt="image" src="https://github.com/user-attachments/assets/e76c8534-b459-482c-a780-302e2c237344" />
+
+Time:38.48
 
