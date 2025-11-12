@@ -1,3 +1,9 @@
+If top left bin is missing in select File> New>RScript
+
+<img width="2004" height="1660" alt="image" src="https://github.com/user-attachments/assets/71b55e6f-0a50-468c-b182-0821b9877bab" />
+
+
+
 Source: https://www.youtube.com/watch?v=ZoGISHaZpjo
 # Variable: stores temporary values
 <img width="1550" height="1708" alt="image" src="https://github.com/user-attachments/assets/41a5b174-8aa8-4687-b343-37ddb476457b" />
@@ -210,5 +216,54 @@ So extract a column from a Dataframe is very simple--all you have to do is to wr
 
 <img width="2122" height="1142" alt="image" src="https://github.com/user-attachments/assets/e76c8534-b459-482c-a780-302e2c237344" />
 
-Time:38.48
+Now let's work with some in-built functions--so we will see these functions in top of the iris dataset. To view the dataset we will use 'view' function. 
+
+```r
+View(iris)
+```
+
+<img width="1258" height="850" alt="image" src="https://github.com/user-attachments/assets/c18009f2-4ac0-4f72-b06e-e148792ae3ef" />
+
+In iris dataset, columns 2-5--contain features and the last column is the class variable with three classes: written in text. 
+
+Now use the first in-built function 'str' representing structure.
+
+```r
+str(iris)
+```
+
+str tells us the full structure of the dataframe:
+
+<img width="1428" height="288" alt="image" src="https://github.com/user-attachments/assets/71a37fbb-8a11-49a7-b36f-fca16e7a3ebd" />
+
+It says us the dataset has 150 observations and five variables. It says that the features are 'num' or numeric variables and the output is facto variable. 
+
+Then we have 'head' function through which we can glance the fist five rows of the dataset.
+
+```r
+head(iris)
+```
+
+<img width="1152" height="334" alt="image" src="https://github.com/user-attachments/assets/910f93ab-50b3-4bfa-ba8f-03aed32c8003" />
+
+To see the first 10 rows:
+
+```r
+head(iris,n=10)
+```
+
+<img width="1186" height="420" alt="image" src="https://github.com/user-attachments/assets/0416bd5b-559d-4006-bb64-f2fc9610ef0e" />
+
+Like 'head' function, we also have 'tail' function through which we can see the last 6 data points:
+<img width="1128" height="344" alt="image" src="https://github.com/user-attachments/assets/59733667-2fd5-4031-b402-e9527be0473a" />
+
+similarly, to view the last 10 points:
+
+```r
+tail(iris,n=10)
+```
+<img width="1130" height="470" alt="image" src="https://github.com/user-attachments/assets/8435805a-9abf-4bd0-bf0f-fae518e6507a" />
+
+
+Time:41.18
 
