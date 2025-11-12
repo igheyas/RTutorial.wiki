@@ -264,6 +264,25 @@ tail(iris,n=10)
 ```
 <img width="1130" height="470" alt="image" src="https://github.com/user-attachments/assets/8435805a-9abf-4bd0-bf0f-fae518e6507a" />
 
+Then we have 'table' function: which is to find the count/frequency categorical values in categorical variable column.
+So we have only one categorical column called 'Species':
 
-Time:41.18
+```r
+table(iris$Species)
+```
+
+<img width="642" height="170" alt="image" src="https://github.com/user-attachments/assets/8cad730c-d1a8-4f3a-89af-526fb2cba57d" />
+
+Then we have arithmetic functions: min,max, mean, and range.
+
+```r
+min(iris$Sepal.Width)
+max(iris$Sepal.Width)
+mean(iris$Sepal.Width)
+range(iris$Sepal.Width)
+```
+
+<img width="606" height="318" alt="image" src="https://github.com/user-attachments/assets/13142f65-e596-4d29-9a52-4c28cce860a2" />
+
+Time:43:38
 
