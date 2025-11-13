@@ -283,6 +283,31 @@ range(iris$Sepal.Width)
 ```
 
 <img width="606" height="318" alt="image" src="https://github.com/user-attachments/assets/13142f65-e596-4d29-9a52-4c28cce860a2" />
+To check the first element's value in Sepal.Length:
+```r
+if (iris$Sepal.Length[1] > 1) {
+  print("Yes, Sepal.Length[1] is greater than 1")
+}
+```
+<img width="1116" height="162" alt="image" src="https://github.com/user-attachments/assets/075bac55-31b7-494d-8ba0-80b266bf5a14" />
 
-Time:43:38
+```r
+if (iris$Sepal.Length[1] < 1) {
+  print("Yes, Sepal.Length[1] is lower than 1")
+}
+```
+In the following case, we do not get any result since the condition is not fullfilled:
+
+<img width="870" height="166" alt="image" src="https://github.com/user-attachments/assets/141d72f1-7c68-4969-9dc5-1d123ea3444e" />
+
+```r
+if (iris$Sepal.Length[1] > 1) {
+    print("Yes, Sepal.Length[1] is greater than 1")
+  } else {print("No, Sepal.Length[1] is not greater than 1")}
+  
+```
+<img width="1104" height="186" alt="image" src="https://github.com/user-attachments/assets/a170066d-0862-47c9-85ef-609aa8565dbb" />
+
+# Looping Statement
+Time:47:30
 
