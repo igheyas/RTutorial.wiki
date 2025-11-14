@@ -309,5 +309,26 @@ if (iris$Sepal.Length[1] > 1) {
 <img width="1104" height="186" alt="image" src="https://github.com/user-attachments/assets/a170066d-0862-47c9-85ef-609aa8565dbb" />
 
 # Looping Statement
+Looping statement is usually used to repeat a task. There are two loops--1) For loops and 2) While loops. We will start with for loops. 
+So For loops iterates over a list or a particular sequence of items. 
+
+# difference between -> amd <-
+<img width="1410" height="962" alt="image" src="https://github.com/user-attachments/assets/22d5f391-ebd0-488c-a3a6-f7ab7ce7479d" />
+<img width="1870" height="1214" alt="image" src="https://github.com/user-attachments/assets/41e89e34-f10b-4882-ade1-8fd8edb1042e" />
+
+<img width="1536" height="894" alt="image" src="https://github.com/user-attachments/assets/c44fa184-1213-4f36-a242-fbeaa6467bb9" />
+<img width="1798" height="782" alt="image" src="https://github.com/user-attachments/assets/212b9c58-6d2b-4436-a95e-d54a08e1db5b" />
+
+So first create a vector:
+<img width="510" height="126" alt="image" src="https://github.com/user-attachments/assets/1d6666c8-9521-486a-b5fc-b9dfbcb61f5a" />
+
+or 
+
+<img width="478" height="116" alt="image" src="https://github.com/user-attachments/assets/fea5bc18-cc8b-4673-a463-e38112825579" />
+
+Now with For loop, I will add 5 to each of the elements in the vector. 
+
+<img width="464" height="526" alt="image" src="https://github.com/user-attachments/assets/350d249c-f8e5-4b90-a8d5-17cd48ca537b" />
+
 Time:47:30
 
