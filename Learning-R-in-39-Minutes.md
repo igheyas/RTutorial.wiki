@@ -330,5 +330,9 @@ Now with For loop, I will add 5 to each of the elements in the vector.
 
 <img width="464" height="526" alt="image" src="https://github.com/user-attachments/assets/350d249c-f8e5-4b90-a8d5-17cd48ca537b" />
 
-Time:47:30
+Now I will show while loop:
+
+<img width="418" height="400" alt="image" src="https://github.com/user-attachments/assets/28eda3dd-dfc5-4bd0-967e-58599458b2f0" />
+
+Time:51:21
 
