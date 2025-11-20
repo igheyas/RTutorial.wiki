@@ -441,4 +441,84 @@ View(emplyee)
 
 <img width="1008" height="664" alt="image" src="https://github.com/user-attachments/assets/5027a172-d3ad-4857-b57e-7e5dee6a4b16" />
 
-Time:55:05
+pronounce the package as depliar (
+dplyr)
+%>%--this is called pipe operator
+
+To select individual columns we will use 'select' function which is part of dplyr package:
+
+```r
+employee %>% select(2,3)
+```
+
+<img width="536" height="310" alt="image" src="https://github.com/user-attachments/assets/fcaaf06f-c3d4-4df2-93b2-9f1689999759" />
+Remember indexing in R starts with 1.
+
+we can store selected rows as an object called 'laptop_1_2':
+
+```r
+employee %>% select(2,3)->laptop_1_2
+```
+
+to select multiple consecutive columns, give colon:
+```r
+employee %>% select(1:3)->laptop_1_3
+```
+
+```r
+employee %>% select(1:3)->laptop_1_3
+View(laptop_1_3)
+```
+Now we can use column names instead of column index:
+
+```r
+employee %>% select(Salary,Age)->laptop_cpp
+View(laptop_cpp)
+```
+
+<img width="556" height="410" alt="image" src="https://github.com/user-attachments/assets/a71cfdd5-c77e-4b65-b4a7-0a47ef281d1c" />
+
+To select multiple consecutive columns with column names:
+
+```r
+employee <- read_excel("C:/Users/IAGhe/OneDrive/Documents/r/employee.xlsx")
+
+result <- employee %>%
+  filter(Salary > 100000, Age > 50)
+
+result
+
+
+employee %>% select(employeeID: Age)->laptop_cpp
+View(laptop_cpp)
+
+
+```
+
+<img width="830" height="630" alt="image" src="https://github.com/user-attachments/assets/529a459b-fb82-4b70-8e61-8ca07bf0eff3" />
+
+You can also use select function to select those columns started with certain letters and/or end with certain letters:
+<img width="990" height="212" alt="image" src="https://github.com/user-attachments/assets/0cb0e021-33de-4d9d-94a6-05a0dd5f6e2f" />
+
+```r
+employee %>% select(starts_with("Sa"))->laptop_cpp
+View(laptop_cpp)
+
+```
+<img width="308" height="318" alt="image" src="https://github.com/user-attachments/assets/6c8c6e40-4e6d-4ac0-b5b0-d2bbc97bc11b" />
+
+Now to select columns that ends with certain letters:
+
+<img width="768" height="180" alt="image" src="https://github.com/user-attachments/assets/3b52c782-b875-496f-9d52-7bad8abc76b5" />
+
+```r
+
+employee %>% select(ends_with("D"))->laptop_cpp
+View(laptop_cpp)
+
+```
+
+<img width="684" height="708" alt="image" src="https://github.com/user-attachments/assets/68b02ef5-1f0c-4827-9d9d-297827b8a46d" />
+
+Now this way 'select' function works to select individual columns from the entire dataset
+Time:1:02:35
