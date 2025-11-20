@@ -427,4 +427,18 @@ result
 
 <img width="1674" height="524" alt="image" src="https://github.com/user-attachments/assets/f55fe9e7-59d2-4306-844b-d032f81450dc" />
 
-Time:54:08
+To see the number of rows in employee dataset:
+<img width="272" height="128" alt="image" src="https://github.com/user-attachments/assets/aaa902fb-cd33-4536-b7db-eb1c238a285d" />
+
+To see the number of columns in employee dataframe:
+<img width="340" height="84" alt="image" src="https://github.com/user-attachments/assets/f844df6c-b53c-4a08-ac2e-20196b103bfa" />
+
+Use the following command to view the dataframe:
+
+```r
+View(emplyee)
+```
+
+<img width="1008" height="664" alt="image" src="https://github.com/user-attachments/assets/5027a172-d3ad-4857-b57e-7e5dee6a4b16" />
+
+Time:55:05
