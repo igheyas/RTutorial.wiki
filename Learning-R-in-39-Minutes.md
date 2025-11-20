@@ -397,5 +397,34 @@ result <- employee %>%
   filter(salary > 100000, age > 50)
 
 ```
+<img width="762" height="676" alt="image" src="https://github.com/user-attachments/assets/9b800f80-6264-43fe-ab91-b0e2c2c030a0" />
+
+<img width="1008" height="182" alt="image" src="https://github.com/user-attachments/assets/8258e6c3-5203-4d0a-a9cb-3596e53623db" />
+
+```r
+install.packages("readxl")
+install.packages("dplyr")
+
+library(readxl)
+library(dplyr)
+
+employee <- read_excel("C:/Users/IAGhe/OneDrive/Documents/r/employee.xlsx")
+
+result <- employee %>%
+  filter(Salary > 100000, Age > 50)
+
+result
+```
+
+<img width="1320" height="434" alt="image" src="https://github.com/user-attachments/assets/3f7da710-2c4b-496f-bf87-81ee91d7b2c0" />
+
+<img width="1652" height="594" alt="image" src="https://github.com/user-attachments/assets/0968f960-7961-444b-a38d-79512c95ec24" />
+
+<img width="1682" height="816" alt="image" src="https://github.com/user-attachments/assets/50e4d0c0-2fc5-47f6-9777-af277f67af60" />
+
+<img width="1358" height="1078" alt="image" src="https://github.com/user-attachments/assets/7d6f53aa-26fa-481a-8b44-f6df764a5a7f" />
+<img width="1252" height="1158" alt="image" src="https://github.com/user-attachments/assets/339c85d7-b8a5-4944-8dfc-5681ce852151" />
+
+<img width="1674" height="524" alt="image" src="https://github.com/user-attachments/assets/f55fe9e7-59d2-4306-844b-d032f81450dc" />
 
 Time:54:08
