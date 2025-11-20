@@ -364,5 +364,38 @@ So these are some of the basic operations with the r language.
 # Data Manipulation
 
 Now we will see what is data manipulation and how we perform data manipulation.
-Time:53:24
 
+
+Let's try to understand data manipulation better. Let's assume that our data manager has given us a huge dataset of 1 million rows and 10,000 columns. Now let's suppose your data manager has given you a task of finding out all the employees whose salary is over £100,000 and age is greater than 50. So how do you do it? Obviously you cannot manually check 1 million rows to check the employee's salary and age--right? It would be very time consuming. So here the data manipulation operation comes in. So all you have to do is write one simple line of code and you can easily extract all of those employees whose salary is over £100,000 and age is over 50. To perform data manipulation operation with R, we have the deployer package This deployer package is based on grammar of data manipulation and it makes data manipulation task extremely easy. 
+
+<img width="1436" height="742" alt="image" src="https://github.com/user-attachments/assets/d375bf11-ed41-4886-8465-2665632bd8f8" />
+
+```r
+install.packages("readxl")
+install.packages("dplyr")
+```
+
+<img width="1344" height="386" alt="image" src="https://github.com/user-attachments/assets/e8ffecad-e26c-4b62-9444-a17eadbb01dc" />
+
+<img width="1530" height="550" alt="image" src="https://github.com/user-attachments/assets/101e42b1-9caa-48a1-9ecd-0f055960a227" />
+
+```r
+employee <- read_excel("C:\\Users\\IAGhe\\OneDrive\\Documents\\r\\employee.xlsx")
+```
+
+<img width="1514" height="456" alt="image" src="https://github.com/user-attachments/assets/fec56d8c-6d44-4872-9e14-d51e6b89c7e6" />
+
+
+```r
+employee <- read_excel("C:/Users/IAGhe/OneDrive/Documents/r/employee.xlsx")
+```
+
+<img width="1422" height="626" alt="image" src="https://github.com/user-attachments/assets/b277a6b9-4ad6-436f-9b72-c6c76083b120" />
+
+```r
+result <- employee %>%
+  filter(salary > 100000, age > 50)
+
+```
+
+Time:54:08
