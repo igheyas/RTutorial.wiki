@@ -334,5 +334,35 @@ Now I will show while loop:
 
 <img width="418" height="400" alt="image" src="https://github.com/user-attachments/assets/28eda3dd-dfc5-4bd0-967e-58599458b2f0" />
 
-Time:51:21
+# User-defined Function
+Now let's talk about user defined function. 
+
+<img width="1452" height="964" alt="image" src="https://github.com/user-attachments/assets/ef589c00-4a74-437f-8b1a-a6718591b7a3" />
+
+
+User defined function is used to perform any task. Let's suppose we want to create a calculator. To create calculator you want to create individual module for each different operation like addition, subtraction, multiplication and division. 
+So we will create a function with the name add five which will basically take a number and add 5 to it. To create a function we will use keyword 'function' followed by parenthesis where we will give parameters. Inside the body within curly brackets you will define the function supposed to do:
+I will store the function as an object named 'add5':
+
+```r
+add5=function(x){
+  print(x+5)
+}
+
+```
+
+Now call the above-defined function and pass a value of x:
+
+```r
+add5(1)
+```
+<img width="232" height="92" alt="image" src="https://github.com/user-attachments/assets/b5c59839-4816-4471-b9f3-e6b37299c3b1" />
+
+so this way you create user-defined function. 
+So these are some of the basic operations with the r language. 
+
+# Data Manipulation
+
+Now we will see what is data manipulation and how we perform data manipulation.
+Time:53:24
 
