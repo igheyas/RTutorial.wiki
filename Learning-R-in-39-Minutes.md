@@ -520,5 +520,50 @@ View(laptop_cpp)
 
 <img width="684" height="708" alt="image" src="https://github.com/user-attachments/assets/68b02ef5-1f0c-4827-9d9d-297827b8a46d" />
 
-Now this way 'select' function works to select individual columns from the entire dataset
-Time:1:02:35
+Now this way 'select' function works to select individual columns from the entire dataset.
+
+Now we'll learn about 'filter' function which is used to select certain records based on the certain conditions:
+
+For example we want to select those rows where column 'company' has the value 'Dell' and store them in the opject 'laptop_Dell':
+
+<img width="804" height="94" alt="image" src="https://github.com/user-attachments/assets/1436dfe5-3204-4b16-b651-3c451586863d" />
+
+Let's give another condition where we want to select all records in 'laptop' dataset where the values of 'inches' column is greater than 15:
+
+<img width="742" height="160" alt="image" src="https://github.com/user-attachments/assets/35100004-2bf4-4b8b-a9c7-454ebb313aba" />
+
+so if you glance of selected object 'laptop_15_inch':
+
+<img width="1442" height="502" alt="image" src="https://github.com/user-attachments/assets/d06e1305-b253-4e09-86a4-7cc253bbe6e2" />
+
+With filter functions we can give multiple conditions with 'and' operator:
+
+<img width="1058" height="148" alt="image" src="https://github.com/user-attachments/assets/78e459e4-9a28-425d-8a9d-920e1c8f04c0" />
+
+It select the following:
+<img width="1440" height="372" alt="image" src="https://github.com/user-attachments/assets/47b3e899-878a-4432-a04c-a32c17467019" />
+
+
+Now we can also combine 'select' and 'filter' function together--through which we can select only certain columns and certain records:
+
+<img width="1408" height="100" alt="image" src="https://github.com/user-attachments/assets/1099af3e-1b44-4ef1-a1dd-4cbd6ecf18c0" />
+
+Now we can see the attached:
+
+<img width="722" height="480" alt="image" src="https://github.com/user-attachments/assets/d51388df-ef71-40f0-9803-2435d1993aef" />
+
+Let's give another example:
+
+<img width="1424" height="226" alt="image" src="https://github.com/user-attachments/assets/f1474379-13ac-4035-9cb3-273d6d4db55b" />
+
+And we get the attached:
+
+<img width="1214" height="506" alt="image" src="https://github.com/user-attachments/assets/ff5ad737-9651-4cd2-893f-5f0eb5dcbedb" />
+
+This is how we can perform different data manipulation operation through dplyr package. 
+
+# Data Visualisation
+
+<img width="2070" height="970" alt="image" src="https://github.com/user-attachments/assets/205f893a-4d23-4180-afd0-add4f44be38d" />
+
+Time:1:07:46
