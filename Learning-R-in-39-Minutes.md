@@ -609,4 +609,36 @@ ggplot(data=diamonds,aes(x=price))+geom_histogram()
 
 <img width="1246" height="922" alt="image" src="https://github.com/user-attachments/assets/bbdeb9ee-f900-46d9-a11b-0744dc942218" />
 
-Time:1:12:46
+So now we have successfully made the histogram for price column. Now let's break down the syntax. 
+We told that ggplot stacks layers. First layer is data layer where we specify the data
+
+```r
+library(ggplot2)
+ggplot(data=diamonds)
+```
+It shows:
+<img width="1354" height="974" alt="image" src="https://github.com/user-attachments/assets/2ba22313-ff8c-47e7-aa13-3eb501b5e274" />
+
+The second layer is aesthetic layer where we specify the variable whose histogram needs to be made
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=price))
+```
+It will show the following. You can see that based on the selected variable, it has mapped the axis.
+<img width="1308" height="974" alt="image" src="https://github.com/user-attachments/assets/e95e174f-b46f-4e0f-b256-49a360f24869" />
+
+The third layer is the geometry layer. to add geometry layer we use '+' and then add the layer. We want to create histogram in geometry layer, so we will use geom_histogram function.
+
+```r
+
+library(ggplot2)
+ggplot(data=diamonds,aes(x=price))+geom_histogram()
+
+```
+Now we can see:
+
+<img width="1296" height="982" alt="image" src="https://github.com/user-attachments/assets/a5249757-5875-4c41-8241-bcb11abe5fcc" />
+
+So now we got everything. No go ahead and add some colour to the histogram.
+Time:1:15:14
