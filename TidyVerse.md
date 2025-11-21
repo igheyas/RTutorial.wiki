@@ -1,0 +1,55 @@
+<img width="1576" height="828" alt="image" src="https://github.com/user-attachments/assets/6f5605f6-0261-4c04-90d1-57c05efa0b85" />
+<img width="1262" height="764" alt="image" src="https://github.com/user-attachments/assets/b56a5a40-031d-4ecb-80db-4899fa80488f" />
+<img width="1316" height="718" alt="image" src="https://github.com/user-attachments/assets/61e9519e-110b-4d7b-9e2c-334bd0f3282b" />
+<img width="1370" height="900" alt="image" src="https://github.com/user-attachments/assets/339f03b0-f806-4629-ab7d-c0ba2f743e3e" />
+<img width="924" height="504" alt="image" src="https://github.com/user-attachments/assets/c5063842-8d65-4d09-9fc6-18324d0e4b44" />
+<img width="1398" height="780" alt="image" src="https://github.com/user-attachments/assets/77fcebe9-52aa-490d-bd00-c84ce0dd7bad" />
+<img width="1350" height="684" alt="image" src="https://github.com/user-attachments/assets/f40314c6-d02d-41e6-ae04-89f249ea08bc" />
+<img width="1252" height="610" alt="image" src="https://github.com/user-attachments/assets/b8f851e1-c540-4a5f-b433-f98571264d02" />
+<img width="1444" height="866" alt="image" src="https://github.com/user-attachments/assets/6d0197d1-695e-453b-a84c-d1999b739cc3" />
+<img width="1616" height="706" alt="image" src="https://github.com/user-attachments/assets/557db278-ad5d-45e7-8b82-6c67d1272a96" />
+<img width="1632" height="1026" alt="image" src="https://github.com/user-attachments/assets/a47258f2-2c8a-468b-b0b6-0eb51d7001a4" />
+
+```r
+install.packages("tidyverse")
+```
+
+```r
+library(tidyverse)
+
+data(diamonds)
+class(diamonds)
+
+```
+<img width="814" height="88" alt="image" src="https://github.com/user-attachments/assets/f1d54d00-ec63-4a86-a356-6d7a5ed076d5" />
+
+<img width="1010" height="604" alt="image" src="https://github.com/user-attachments/assets/c07adabd-6f22-4b90-9c85-c055eb782368" />
+
+<img width="1028" height="254" alt="image" src="https://github.com/user-attachments/assets/692b7d31-074d-40ce-80b8-512c338d555d" />
+
+```r
+head(diamonds)
+```
+<img width="1322" height="382" alt="image" src="https://github.com/user-attachments/assets/5eb964c2-8f87-4804-92e4-f236c5268e05" />
+<img width="764" height="274" alt="image" src="https://github.com/user-attachments/assets/050d0b05-67b5-45d1-add4-41f0aaf6e52b" />
+
+```r
+glimpse(diamonds)
+```
+It shows:
+<img width="1494" height="478" alt="image" src="https://github.com/user-attachments/assets/375f55b1-bec3-4fb5-8efa-0c7b9078d866" />
+<img width="896" height="418" alt="image" src="https://github.com/user-attachments/assets/fd3c64e8-a39c-4283-9279-7ca7d08a2bfd" />
+<img width="804" height="368" alt="image" src="https://github.com/user-attachments/assets/ea9c49df-ea2b-43a6-b62f-5c40163b4715" />
+
+```r
+iris$Sepal.Length
+```
+
+<img width="1532" height="308" alt="image" src="https://github.com/user-attachments/assets/5f6fae00-24ae-4d51-b8ec-2954269cf387" />
+
+We are using diamonds or iris dataset:
+<img width="902" height="698" alt="image" src="https://github.com/user-attachments/assets/851523fa-5c3d-47dd-a5ca-d784d3a50766" />
+<img width="1374" height="636" alt="image" src="https://github.com/user-attachments/assets/2fe113f9-c090-4f37-856d-37dfda1ff080" />
+<img width="506" height="520" alt="image" src="https://github.com/user-attachments/assets/b6311fec-26c6-4c08-8b0f-c5367132f241" />
+
+<img width="1482" height="366" alt="image" src="https://github.com/user-attachments/assets/a76b0c8b-7082-4733-a4c4-a98e3f6ffc57" />
