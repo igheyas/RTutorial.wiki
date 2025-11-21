@@ -54,3 +54,6 @@ We are using diamonds or iris dataset:
 <img width="1374" height="636" alt="image" src="https://github.com/user-attachments/assets/2fe113f9-c090-4f37-856d-37dfda1ff080" />
 <img width="506" height="520" alt="image" src="https://github.com/user-attachments/assets/b6311fec-26c6-4c08-8b0f-c5367132f241" />
 
+<img width="1798" height="1092" alt="image" src="https://github.com/user-attachments/assets/63d02c6b-dd34-46d9-944b-be3cc84f56c8" />
+<img width="1060" height="850" alt="image" src="https://github.com/user-attachments/assets/c73d2ee7-42ef-4f9c-90e9-50e5348530e0" />
+<img width="1366" height="548" alt="image" src="https://github.com/user-attachments/assets/4aeea363-07ec-483c-99c3-6041f4be20a1" />
