@@ -589,4 +589,24 @@ View(diamonds)
 ```
 <img width="1354" height="750" alt="image" src="https://github.com/user-attachments/assets/7cfd35e9-9716-4a35-b89c-84b4b28c409c" />
 
-Time:1:10:18
+let's check number of rows and columns in diamonds dataset:
+
+<img width="384" height="182" alt="image" src="https://github.com/user-attachments/assets/262692af-6301-47e8-ab33-36de5ceed023" />
+
+Now let's try to understand the diamonds dataset properly:
+
+```r
+?diamonds
+```
+<img width="1464" height="894" alt="image" src="https://github.com/user-attachments/assets/40cd9b57-427f-4b24-a8bc-a46cf25ef1c4" />
+
+In the marked bin you can see the description of the dataset.
+So let's make some plots on the dataset starting with the histogram. With the help of histogram we can do univariate analysis. By univariate analysis, we mean we can understand one column. With histogram, we can understand the distribution of single column. so let's make a histogram for the price column.
+
+```r
+ggplot(data=diamonds,aes(x=price))+geom_histogram()
+```
+
+<img width="1246" height="922" alt="image" src="https://github.com/user-attachments/assets/bbdeb9ee-f900-46d9-a11b-0744dc942218" />
+
+Time:1:12:46
