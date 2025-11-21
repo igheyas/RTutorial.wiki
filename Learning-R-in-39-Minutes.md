@@ -751,4 +751,32 @@ This gives us:
 
 <img width="1276" height="978" alt="image" src="https://github.com/user-attachments/assets/39d9d3e7-82ca-40a1-b435-a0e1e66e6147" />
 
-Time:1:18:20
+This way each boxplot has different colour. X -axis contains the categorical values of column clarity and each value is shown with different colour. 
+
+Now we will fill with 'cut' column in aes function. Now each box plot may have multi-colours since x-axis does not contain the categorical value of cut column.
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=clarity,y=carat, fill=cut))+geom_boxplot()
+
+```
+This gives us: 
+<img width="1324" height="996" alt="image" src="https://github.com/user-attachments/assets/f40c0805-5955-4048-81b4-e6025968e3ee" />
+
+So here we got for carity value multiple boxplots (each representing one cut value). 
+
+So now will create one subplot for each cut value--so I will add a new function called faced_grid() function. Then I will give tilda (~) symbol followed by the column name on which subplots will be made--here it is 'cut':
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=clarity,y=carat, fill=cut))+geom_boxplot()+facet_grid(~cut)
+
+```
+This gives us:
+
+<img width="2312" height="1550" alt="image" src="https://github.com/user-attachments/assets/a753b75d-09a1-4111-9b80-123e9320fc5f" />
+
+See 'cut' column has five categories and for each category in the above boxplot, a subplot has been  created
+
+Now we will do one more thing in visualisation---that is we will add theme to our plot. 
+Time:1:25:05
