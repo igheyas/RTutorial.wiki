@@ -726,5 +726,29 @@ Now we can see each diamond's price, carat and cut values.
 ## Box plot
 
 Now we will draw boxplot. 
+I boxplot we try to know how a numeric variable changes with a categorical variable. In this example we will try to understand how the caret value of diamond changes with the clarity of a diamond. so in this case we will map the clarity column on x-axis and caret column on y-axis inside the aes function and we will use geom_boxplot() function for this:
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=clarity,y=carat))+geom_boxplot()
+
+```
+
+This gives us:
+<img width="1306" height="982" alt="image" src="https://github.com/user-attachments/assets/0cedcf2b-6371-4ec0-880c-de532e514474" />
+
+Here first horizontal line first quartile, 2nd one median and 3rd one third quartile--dots at each end are outliars. 
+
+Now to fill the boxplots based on the clarity of the diamond:
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=clarity,y=carat, fill=clarity))+geom_boxplot()
+
+```
+
+This gives us:
+
+<img width="1276" height="978" alt="image" src="https://github.com/user-attachments/assets/39d9d3e7-82ca-40a1-b435-a0e1e66e6147" />
 
 Time:1:18:20
