@@ -49,7 +49,8 @@ iris$Sepal.Length
 
 We are using diamonds or iris dataset:
 <img width="902" height="698" alt="image" src="https://github.com/user-attachments/assets/851523fa-5c3d-47dd-a5ca-d784d3a50766" />
+<img width="1482" height="366" alt="image" src="https://github.com/user-attachments/assets/a76b0c8b-7082-4733-a4c4-a98e3f6ffc57" />
+
 <img width="1374" height="636" alt="image" src="https://github.com/user-attachments/assets/2fe113f9-c090-4f37-856d-37dfda1ff080" />
 <img width="506" height="520" alt="image" src="https://github.com/user-attachments/assets/b6311fec-26c6-4c08-8b0f-c5367132f241" />
 
-<img width="1482" height="366" alt="image" src="https://github.com/user-attachments/assets/a76b0c8b-7082-4733-a4c4-a98e3f6ffc57" />
