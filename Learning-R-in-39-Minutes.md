@@ -640,5 +640,58 @@ Now we can see:
 
 <img width="1296" height="982" alt="image" src="https://github.com/user-attachments/assets/a5249757-5875-4c41-8241-bcb11abe5fcc" />
 
-So now we got everything. No go ahead and add some colour to the histogram.
-Time:1:15:14
+So now we got everything. No go ahead and add some colour to the histogram. To do this we have to add 'fill' attribute inside the geom_histogram function.
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=price))+geom_histogram(fill='green')
+```
+We get:
+<img width="1304" height="972" alt="image" src="https://github.com/user-attachments/assets/abb61d7c-f07a-4a43-8f09-bf5535eb87b0" />
+
+I can now add a boundary colour to all of the bins. To do this we have to use 'col' attribute. 
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=price))+geom_histogram(fill='green', col='orange')
+```
+This gives us:
+<img width="1294" height="966" alt="image" src="https://github.com/user-attachments/assets/4749f8ca-aa96-48ce-90c5-5619598404b8" />
+The histogram is used to understand the distribution of a continuous variable and bar plot is used to understand the distribution of a categorical variable.
+Now we will draw  bar plot to understand the distribution of the categorical variable:
+
+We'll use barplot for the 'cut' column:
+
+<img width="1464" height="840" alt="image" src="https://github.com/user-attachments/assets/d93f2528-820a-4ba9-9bdf-dd46a6d6dc7e" />
+
+We will use geom_bar() function to plot the bar plot:
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=cut))+geom_bar()
+```
+This gives us the following:
+
+<img width="1286" height="940" alt="image" src="https://github.com/user-attachments/assets/433f986a-7713-41d6-8f90-15786943fed5" />
+
+Now add coulour to the bar plot:
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=cut))+geom_bar(fill='palegreen4')
+
+```
+This gives us the following:
+<img width="1256" height="972" alt="image" src="https://github.com/user-attachments/assets/170e8776-068c-4e65-88d2-592205f5b5f0" />
+
+Now if we want add colour to the bar based on the values in cut column, we have to put fill attribute inside the aes function and set its value to column name.
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(x=cut,fill=cut))+geom_bar()
+
+```
+
+This will give us:
+<img width="1280" height="998" alt="image" src="https://github.com/user-attachments/assets/8d190cea-4003-4ac9-872b-bdbf2055d1b8" />
+
+Time:1:18:20
