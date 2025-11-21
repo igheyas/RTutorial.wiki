@@ -561,6 +561,9 @@ And we get the attached:
 <img width="1214" height="506" alt="image" src="https://github.com/user-attachments/assets/ff5ad737-9651-4cd2-893f-5f0eb5dcbedb" />
 
 This is how we can perform different data manipulation operation through dplyr package. 
+# Comment Sign
+<img width="1448" height="804" alt="image" src="https://github.com/user-attachments/assets/c5cfbb0b-1581-42fc-968b-7252b0c1b991" />
+<img width="1366" height="960" alt="image" src="https://github.com/user-attachments/assets/66a98fc4-4edd-4239-baff-2de007b5e0aa" />
 
 # Data Visualisation
 
@@ -569,5 +572,21 @@ Now we will learn visualisation of data through ggplot2 package. Now consider th
 
 <img width="1678" height="642" alt="image" src="https://github.com/user-attachments/assets/4fc388c7-f7bc-40cf-a48e-1cd7f054e73c" />
 
-In R ggplot2 package is used for visualisation. ggplot2 is based on the grammar of data visualisation. Each language has a grammar associated with it and visualisation is like a grammar--so it has also grammar associated with it. Through ggplot2 you can stack layers of data on each other. First you need decide which layers of data you want to use. 
-Time:1:07:46
+In R ggplot2 package is used for visualisation. ggplot2 is based on the grammar of data visualisation. Each language has a grammar associated with it and visualisation is like a grammar--so it has also grammar associated with it. Through ggplot2 you can stack layers of data on each other. First you need decide which layers of data you want to use. first you have to decide data layer (which columns to visualise), then aesthetic layer, which data column will be on x axis and which columns on y-axis and which columns will only determine the colours of the plots. After aesthetic layer, we have geometric layer--these geometries are basically the plot you build. scatter plot, histogram, box plot--all are geometries--so these are the some of the basics of data visualisation. 
+
+Our first step will be to load ggplot2 library:
+
+```r
+library(ggplot2)
+```
+```r
+# install package
+install.packages("ggplot2")
+# load the package
+library(ggplot2)
+# View a builtin dataset in R
+View(diamonds)
+```
+<img width="1354" height="750" alt="image" src="https://github.com/user-attachments/assets/7cfd35e9-9716-4a35-b89c-84b4b28c409c" />
+
+Time:1:10:18
