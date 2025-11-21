@@ -694,4 +694,37 @@ ggplot(data=diamonds,aes(x=cut,fill=cut))+geom_bar()
 This will give us:
 <img width="1280" height="998" alt="image" src="https://github.com/user-attachments/assets/8d190cea-4003-4ac9-872b-bdbf2055d1b8" />
 
+## Scatter Plot
+Now let's create a scatter plot. Through scatter plot we can understand the distribution between two numeric columns. so how does one numeric column vary with another numerical column. In our example, we will try to understand how the price of diamond vary with the carat value. 
+So in aesthetic layer I will map price on y axis and carat on x-axis. Then since I have to create a scatter plot, I will use geom_point() function:
+
+```r
+
+library(ggplot2)
+ggplot(data=diamonds,aes(y=price,x=carat))+geom_point()
+```
+This will give us:
+
+<img width="1298" height="1010" alt="image" src="https://github.com/user-attachments/assets/f4b965ed-4d11-437e-9cda-66a4d22129ea" />
+
+here each point shows one diamond with associated price and carat value.
+
+Now to see whether a diamond with a given price and carat is good...ideal etc. we have to put 'col' argument inside the aes function and set its value to column name 'cut':
+
+```r
+library(ggplot2)
+ggplot(data=diamonds,aes(y=price,x=carat, col=cut))+geom_point()
+
+
+```
+This gives us: 
+
+<img width="1314" height="988" alt="image" src="https://github.com/user-attachments/assets/6712ac86-d2b8-4d47-998d-abb12a025866" />
+
+Now we can see each diamond's price, carat and cut values.
+
+## Box plot
+
+Now we will draw boxplot. 
+
 Time:1:18:20
