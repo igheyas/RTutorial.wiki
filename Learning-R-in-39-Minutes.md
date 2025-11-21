@@ -778,5 +778,21 @@ This gives us:
 
 See 'cut' column has five categories and for each category in the above boxplot, a subplot has been  created
 
-Now we will do one more thing in visualisation---that is we will add theme to our plot. 
-Time:1:25:05
+Now we will do one more thing in visualisation---that is we will add theme layer to our plot--we want to change the background colour to pale green. We will use element_rect function for that since everything is rectangular:
+
+```r
+library(ggplot2)
+
+data(diamonds)  # load the diamonds dataset
+
+ggplot(data = diamonds, 
+       aes(x = clarity, y = carat, fill = cut)) +
+  geom_boxplot() +
+  facet_grid(~ cut) +
+  theme(plot.background = element_rect(fill = "palegreen"))
+```
+This gives us:
+<img width="1286" height="900" alt="image" src="https://github.com/user-attachments/assets/404e0a17-b051-4a86-b26f-aaea7b947761" />
+
+Now this looks more beautiful--isn't it. Like this we can add theme to our plot.
+Time:1:25:47
