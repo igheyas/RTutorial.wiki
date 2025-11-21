@@ -795,4 +795,26 @@ This gives us:
 <img width="1286" height="900" alt="image" src="https://github.com/user-attachments/assets/404e0a17-b051-4a86-b26f-aaea7b947761" />
 
 Now this looks more beautiful--isn't it. Like this we can add theme to our plot.
-Time:1:25:47
+
+Now let's do some case study, we will  use pokemone dataset and use data manipulation and visualisation techniques on it. 
+so first task will be to load the dataset using read.csv function and store the dataset as pokemon object. 
+
+
+<img width="822" height="122" alt="image" src="https://github.com/user-attachments/assets/79132d13-cba1-4241-a6f1-e4775158c7ad" />
+
+<img width="1770" height="942" alt="image" src="https://github.com/user-attachments/assets/fcee06ed-1815-410a-8555-cb6c1de90470" />
+
+<img width="1752" height="1074" alt="image" src="https://github.com/user-attachments/assets/b62c93f3-8c1d-4bc0-a9ea-98c01f3b5d5e" />
+<img width="1468" height="870" alt="image" src="https://github.com/user-attachments/assets/0655771e-63d0-4972-be21-241e0d5dde5c" />
+
+<img width="1266" height="912" alt="image" src="https://github.com/user-attachments/assets/052450bc-2373-4e6c-8084-41cee3ab72d0" />
+<img width="1740" height="918" alt="image" src="https://github.com/user-attachments/assets/0ff1a8eb-7d61-4876-b7f1-885b564adc1a" />
+
+<img width="1132" height="778" alt="image" src="https://github.com/user-attachments/assets/f46c834c-df0b-419c-806f-9735ce1f9a33" />
+
+<img width="1320" height="856" alt="image" src="https://github.com/user-attachments/assets/e8b5a2d8-4c4b-4218-a9bc-be6c7619e38c" />
+
+<img width="1690" height="848" alt="image" src="https://github.com/user-attachments/assets/33af44ed-9ad7-44a3-8030-4e0a854579d3" />
+
+
+Time:2:31:15
