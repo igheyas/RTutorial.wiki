@@ -565,5 +565,9 @@ This is how we can perform different data manipulation operation through dplyr p
 # Data Visualisation
 
 <img width="2070" height="970" alt="image" src="https://github.com/user-attachments/assets/205f893a-4d23-4180-afd0-add4f44be38d" />
+Now we will learn visualisation of data through ggplot2 package. Now consider the same example of a excel sheet with lots of rows and lots of columns. without charts or graphs you will understand anything. 
 
+<img width="1678" height="642" alt="image" src="https://github.com/user-attachments/assets/4fc388c7-f7bc-40cf-a48e-1cd7f054e73c" />
+
+In R ggplot2 package is used for visualisation. ggplot2 is based on the grammar of data visualisation. Each language has a grammar associated with it and visualisation is like a grammar--so it has also grammar associated with it. Through ggplot2 you can stack layers of data on each other. First you need decide which layers of data you want to use. 
 Time:1:07:46
