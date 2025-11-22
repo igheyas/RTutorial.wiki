@@ -57,3 +57,17 @@ We are using diamonds or iris dataset:
 <img width="1798" height="1092" alt="image" src="https://github.com/user-attachments/assets/63d02c6b-dd34-46d9-944b-be3cc84f56c8" />
 <img width="1060" height="850" alt="image" src="https://github.com/user-attachments/assets/c73d2ee7-42ef-4f9c-90e9-50e5348530e0" />
 <img width="1366" height="548" alt="image" src="https://github.com/user-attachments/assets/4aeea363-07ec-483c-99c3-6041f4be20a1" />
+
+## 2nd Module
+
+<img width="1670" height="970" alt="image" src="https://github.com/user-attachments/assets/afdefe8f-a74a-45a2-9bf3-26841c72f012" />
+
+```r
+object %>%
+  function1() %>%
+  function2() %>%
+  function3()
+
+```
+
+here  %>% -- what come before first % will be act as input and what comes after %
