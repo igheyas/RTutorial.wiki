@@ -164,3 +164,22 @@ cor(select(diamonds, carat, price))
 
 <img width="718" height="188" alt="image" src="https://github.com/user-attachments/assets/e46316d9-9b6b-49e3-b24b-5d8bc42df51a" />
 
+<img width="1350" height="828" alt="image" src="https://github.com/user-attachments/assets/8a651d01-ce88-4971-bb56-99c831175c99" />
+
+```r
+diamonds |>
+  filter(carat > 1)
+
+```
+It shows:
+
+<img width="602" height="98" alt="image" src="https://github.com/user-attachments/assets/eec1cccf-c9c5-49c9-b017-49c714805ad0" />
+
+```r
+diamonds |>
+  filter(carat > 1)
+
+```
+<img width="1444" height="492" alt="image" src="https://github.com/user-attachments/assets/4fd49f1e-a5db-4287-8468-eb35cf7c331d" />
+<img width="1168" height="928" alt="image" src="https://github.com/user-attachments/assets/680bdece-39ce-4553-9706-7ea2ac60fa8c" />
+
