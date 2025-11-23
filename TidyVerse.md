@@ -105,3 +105,24 @@ arrange(
 )
 
 ```
+
+This will show:
+<img width="1288" height="554" alt="image" src="https://github.com/user-attachments/assets/f76b623e-b239-435d-927a-f594e7088efc" />
+
+<img width="1356" height="784" alt="image" src="https://github.com/user-attachments/assets/69bc6183-e991-4980-ae37-45790c6a5018" />
+
+```r
+diamonds %>% filter(cut == "Ideal")
+
+```
+
+This yields:
+
+<img width="1182" height="538" alt="image" src="https://github.com/user-attachments/assets/b7037844-1b44-48f5-9ff8-f36e2699a9d0" />
+
+```r
+filter(diamonds, cut == "Ideal")
+```
+
+This yields:
+<img width="1190" height="512" alt="image" src="https://github.com/user-attachments/assets/6e79e632-83d6-4e25-a364-e56a8188cd71" />
