@@ -71,3 +71,37 @@ object %>%
 ```
 
 here  %>% -- what come before first % will be act as input and what comes after %
+
+<img width="1066" height="688" alt="image" src="https://github.com/user-attachments/assets/11eea384-fd26-494a-9f55-fa9604dbf73a" />
+
+To download diamonds:
+```r
+library(readxl)
+library(dplyr)
+
+library(ggplot2)
+
+data(diamonds)
+```
+library(dplyr)---will required for using %>% and ggplot2 will be required to download diamonds data
+
+```r
+diamonds %>%
+  filter(carat > 0.11) %>%
+  arrange(desc(price))
+```
+
+This gives:
+<img width="1358" height="526" alt="image" src="https://github.com/user-attachments/assets/97c59946-9bed-4b09-b581-2436b637336c" />
+
+<img width="1364" height="428" alt="image" src="https://github.com/user-attachments/assets/5e33d5bf-bd37-4400-a8e8-8820c244e0b2" />
+
+<img width="1010" height="526" alt="image" src="https://github.com/user-attachments/assets/b1df93fb-9ca8-435a-be1b-393e671e6b35" />
+
+```r
+arrange(
+  filter(diamonds, carat > 2),
+  desc(price)
+)
+
+```
