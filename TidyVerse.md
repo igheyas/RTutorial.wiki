@@ -126,3 +126,41 @@ filter(diamonds, cut == "Ideal")
 
 This yields:
 <img width="1190" height="512" alt="image" src="https://github.com/user-attachments/assets/6e79e632-83d6-4e25-a364-e56a8188cd71" />
+
+
+<img width="1434" height="1072" alt="image" src="https://github.com/user-attachments/assets/908d1f7a-5439-4d68-9f43-f06af351cab2" />
+
+
+```r
+diamonds %>%
+  filter(color == "E") %>%          # keep E colour only
+  mutate(price_per_carat = price / carat) %>%   # create new column
+  group_by(cut) %>%                 # group by cut
+  summarise(mean_ppc = mean(price_per_carat))    # summarise
+
+```
+
+This gives:
+
+<img width="1330" height="452" alt="image" src="https://github.com/user-attachments/assets/ff389fe3-1fec-4117-ab8b-faff9bd4b214" />
+
+<img width="1174" height="1130" alt="image" src="https://github.com/user-attachments/assets/2b71c71c-26d8-47fa-99a4-cb23e04819e5" />
+
+<img width="778" height="158" alt="image" src="https://github.com/user-attachments/assets/46e4a89a-353e-4d2b-a513-ffea0626b3be" />
+
+```r
+diamonds %>%
+  select(carat, price) %>%
+  cor(.)
+
+```
+
+<img width="530" height="304" alt="image" src="https://github.com/user-attachments/assets/208b6194-858e-4d64-8c64-db8617989c20" />
+
+
+```r
+cor(select(diamonds, carat, price))
+```
+
+<img width="718" height="188" alt="image" src="https://github.com/user-attachments/assets/e46316d9-9b6b-49e3-b24b-5d8bc42df51a" />
+
