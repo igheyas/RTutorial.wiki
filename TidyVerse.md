@@ -479,3 +479,32 @@ diamonds %>%
 
 ```
 
+<img width="974" height="380" alt="image" src="https://github.com/user-attachments/assets/92b0d3db-11f9-47ec-866d-8d30ad6d4b8d" />
+
+```r
+%in%
+
+```
+
+<img width="982" height="290" alt="image" src="https://github.com/user-attachments/assets/f1c313ab-c933-4c82-b032-fd717617f514" />
+
+```r
+diamonds %>% filter(color %in% c("D", "E", "F"))
+
+```
+<img width="1434" height="518" alt="image" src="https://github.com/user-attachments/assets/38d20912-aeda-43eb-92aa-7ed815c78ea0" />
+
+```r
+c("A", "C", "E") %in% c("C", "E", "F")
+
+```
+<img width="1344" height="790" alt="image" src="https://github.com/user-attachments/assets/c2be25bb-ff0a-488f-ab05-fca521344d8c" />
+
+```r
+filter(color == "D" | color == "E" | color == "F")
+
+```
+<img width="834" height="404" alt="image" src="https://github.com/user-attachments/assets/93e9b78a-9258-4a71-9c43-1a0e7600ecbd" />
+
+<img width="390" height="116" alt="image" src="https://github.com/user-attachments/assets/270b6409-9c8c-4b2d-b9e1-a7bc0b1ccb8a" />
+
