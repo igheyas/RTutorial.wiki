@@ -244,3 +244,35 @@ diamonds %>%
 ```
 <img width="1676" height="862" alt="image" src="https://github.com/user-attachments/assets/2ca04fab-ad10-4b95-bc4b-6631f5b1ceb7" />
 
+```r
+diamonds %>%
+  select(carat, price) %>%
+  cor()
+
+```
+
+<img width="1060" height="214" alt="image" src="https://github.com/user-attachments/assets/f6e071f3-784e-42f7-9682-a48a95959adf" />
+
+```r
+diamonds %>%
+  select(carat, price) %>%
+  summary(.)
+
+```
+
+<img width="1798" height="924" alt="image" src="https://github.com/user-attachments/assets/7876c59f-5752-4321-b7a7-94fbd13b71c6" />
+
+<img width="1370" height="1012" alt="image" src="https://github.com/user-attachments/assets/0f6fbad5-fccf-4f8c-8da4-84e0372ca45b" />
+
+<img width="1246" height="836" alt="image" src="https://github.com/user-attachments/assets/4b5685c0-0baa-45e7-90c3-f7fd1d883911" />
+
+<img width="1036" height="438" alt="image" src="https://github.com/user-attachments/assets/0c9fa585-49cb-40b0-8e42-7f0777d46902" />
+
+```r
+diamonds %>%
+  filter(cut == "Ideal") %>%
+  arrange(desc(price)) %>%
+  select(carat, price, color, clarity) %>%
+  head(5)
+
+```
