@@ -189,3 +189,58 @@ diamonds |>
 <img width="1182" height="542" alt="image" src="https://github.com/user-attachments/assets/fdba63c8-6f23-4721-8b9d-71dbb79275c4" />
 <img width="1476" height="974" alt="image" src="https://github.com/user-attachments/assets/0ead44b0-5f2d-49ec-a764-77e8c3f48b90" />
 <img width="1552" height="1164" alt="image" src="https://github.com/user-attachments/assets/fb6cd905-6f2a-4aa6-b752-c9e9636265d6" />
+
+<img width="1602" height="948" alt="image" src="https://github.com/user-attachments/assets/de14647e-50df-4b7c-aaac-a32a8019e897" />
+<img width="1612" height="230" alt="image" src="https://github.com/user-attachments/assets/7d45bf3c-ef8f-482a-bed5-b3dc2436a4d5" />
+
+```r
+arrange(
+  filter(diamonds, carat > 2),
+  desc(price)
+)
+
+```
+<img width="272" height="96" alt="image" src="https://github.com/user-attachments/assets/0de5d430-4882-47cb-84ed-7fa9f6356d87" />
+
+```r
+diamonds %>%
+  filter(carat > 2) %>%
+  arrange(desc(price))
+
+```
+<img width="970" height="1048" alt="image" src="https://github.com/user-attachments/assets/e5cb99fd-b360-4fb4-b8c7-f9510e7742c2" />
+
+<img width="1408" height="220" alt="image" src="https://github.com/user-attachments/assets/aa9b376d-bb84-44ef-b35d-7371a49c3202" />
+
+```r
+diamonds %>% filter(carat > 2)
+
+```
+<img width="348" height="116" alt="image" src="https://github.com/user-attachments/assets/f1709a1f-795f-4bd7-884a-181ad5c459e4" />
+
+```r
+filter(diamonds, carat > 2)
+
+```
+
+<img width="1110" height="142" alt="image" src="https://github.com/user-attachments/assets/314a4e81-f5f0-41d8-88da-1edf13e37104" />
+
+```r
+diamonds %>%
+  filter(cut == "Ideal") %>%
+  select(carat, price, color)
+
+```
+<img width="1466" height="506" alt="image" src="https://github.com/user-attachments/assets/34759d1a-e689-435f-96ec-f8f97e10626e" />
+
+```r
+diamonds %>%
+  filter(carat > 1) %>%                    # keep larger stones
+  mutate(ppc = price / carat) %>%          # new variable price per carat
+  group_by(color) %>%                      # group by colour
+  summarise(mean_ppc = mean(ppc)) %>%      # average price per carat
+  arrange(desc(mean_ppc))                  # rank highest to lowest
+
+```
+<img width="1676" height="862" alt="image" src="https://github.com/user-attachments/assets/2ca04fab-ad10-4b95-bc4b-6631f5b1ceb7" />
+
