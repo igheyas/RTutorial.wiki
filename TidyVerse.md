@@ -506,5 +506,38 @@ filter(color == "D" | color == "E" | color == "F")
 ```
 <img width="834" height="404" alt="image" src="https://github.com/user-attachments/assets/93e9b78a-9258-4a71-9c43-1a0e7600ecbd" />
 
+```r
+filter(color %in% c("D", "E", "F"))
+
+```
 <img width="390" height="116" alt="image" src="https://github.com/user-attachments/assets/270b6409-9c8c-4b2d-b9e1-a7bc0b1ccb8a" />
 
+```r
+filter(color == "D" | color == "E" | color == "F")
+
+```
+
+<img width="894" height="366" alt="image" src="https://github.com/user-attachments/assets/2a0a5bcc-5cf2-44fa-bc34-4a59db9460df" />
+
+```r
+diamonds %>% filter(cut %in% c("Ideal", "Premium"))
+
+```
+
+<img width="458" height="104" alt="image" src="https://github.com/user-attachments/assets/ca29fed9-0e94-4046-9dad-59e95d2d9564" />
+
+```r
+diamonds %>% filter(!color %in% c("D", "E"))
+
+```
+<img width="1248" height="612" alt="image" src="https://github.com/user-attachments/assets/7f1b33a8-ba4d-40d0-9547-f413390f47a1" />
+
+<img width="1380" height="1030" alt="image" src="https://github.com/user-attachments/assets/f718ad10-14d6-4e5f-8753-8a637e2965fc" />
+
+<img width="1414" height="926" alt="image" src="https://github.com/user-attachments/assets/b97b77e2-da85-4ff9-95ee-206e84f83409" />
+
+<img width="1280" height="554" alt="image" src="https://github.com/user-attachments/assets/a1f9006e-5cee-4e84-a915-8172151b8651" />
+
+<img width="1266" height="1080" alt="image" src="https://github.com/user-attachments/assets/9909a228-57a5-4d01-abde-f2b30f15bbbe" />
+
+<img width="1238" height="1028" alt="image" src="https://github.com/user-attachments/assets/49eee8bb-c89f-47fc-b444-a21f8b74f0b4" />
