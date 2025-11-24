@@ -3,4 +3,4 @@ content
 
 1)[Basic R](https://github.com/igheyas/RTutorial/wiki/Learning-R-in-39-Minutes)
 
-2)Tidyverse
+2) [Tidyverse](https://github.com/igheyas/RTutorial/wiki/TidyVerse)
