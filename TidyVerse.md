@@ -276,3 +276,206 @@ diamonds %>%
   head(5)
 
 ```
+
+<img width="846" height="424" alt="image" src="https://github.com/user-attachments/assets/805cf3a0-e1b9-45ba-ada3-b02fe53fa478" />
+
+```r
+cor(diamonds[, c("carat", "price")])
+
+```
+<img width="364" height="116" alt="image" src="https://github.com/user-attachments/assets/9ad34af0-a0ea-4837-9b41-e2fcf4285de2" />
+
+```r
+diamonds %>%
+  select(carat, price) %>%
+  cor()
+
+```
+<img width="930" height="252" alt="image" src="https://github.com/user-attachments/assets/39f814e6-6606-401b-85c2-0c7b3bb9333a" />
+
+```r
+cor(.)
+
+```
+<img width="1198" height="994" alt="image" src="https://github.com/user-attachments/assets/47d4a415-e1d4-4af2-97b2-e010f8be3344" />
+
+```r
+diamonds %>% filter(carat > 2)
+
+```
+
+<img width="482" height="96" alt="image" src="https://github.com/user-attachments/assets/d9670a8c-4e45-44ed-a3f6-36fb4c629de8" />
+
+```r
+diamonds %>% filter(carat > 1, price > 5000)
+
+```
+
+<img width="320" height="88" alt="image" src="https://github.com/user-attachments/assets/ec2b7c61-336e-420d-9012-710300196a82" />
+
+```r
+diamonds %>% filter(color == "E" | color == "F")
+
+```
+<img width="372" height="96" alt="image" src="https://github.com/user-attachments/assets/6d4a8e07-3048-401e-9e14-04aa27a585db" />
+
+```r
+diamonds %>% filter(color %in% c("D", "E", "F"))
+
+```
+
+<img width="1024" height="212" alt="image" src="https://github.com/user-attachments/assets/7ab9b1f8-0eee-49aa-a19e-c3ee603f9794" />
+
+```r
+diamonds %>% select(carat, price, color)
+
+```
+<img width="330" height="86" alt="image" src="https://github.com/user-attachments/assets/29721a6a-5c1b-4268-95cc-521e4eb1fc60" />
+
+```r
+diamonds %>% select(-price, -x, -y, -z)
+
+```
+
+<img width="524" height="98" alt="image" src="https://github.com/user-attachments/assets/45189447-6a89-4d3d-82b1-2961ed71007f" />
+
+
+```r
+diamonds %>% select(starts_with("c"))
+diamonds %>% select(ends_with("t"))
+
+```
+
+<img width="1056" height="202" alt="image" src="https://github.com/user-attachments/assets/d3615161-10e1-42ca-9e6b-47dbe50efc5b" />
+
+```r
+diamonds %>%
+  mutate(price_per_carat = price / carat)
+
+```
+
+<img width="548" height="110" alt="image" src="https://github.com/user-attachments/assets/14af51f9-7ca0-4e59-bec0-3b300f3aea48" />
+
+```r
+diamonds %>%
+  mutate(price = price / 1000)   # convert to thousands
+
+```
+<img width="494" height="118" alt="image" src="https://github.com/user-attachments/assets/c741aee4-97a4-41a9-a334-113be65c0023" />
+
+```r
+diamonds %>%
+  mutate(
+    ppc = price / carat,
+    log_price = log(price)
+  )
+
+```
+<img width="758" height="170" alt="image" src="https://github.com/user-attachments/assets/402ce6ee-787e-4e72-b02a-e9ed6a0b95d0" />
+
+```r
+diamonds %>% arrange(price)
+
+```
+
+<img width="412" height="108" alt="image" src="https://github.com/user-attachments/assets/0ad2a887-3652-41f4-a1d9-7e6c0de145b3" />
+
+```r
+diamonds %>% arrange(desc(price))
+
+```
+
+<img width="484" height="76" alt="image" src="https://github.com/user-attachments/assets/14f52314-3b85-4953-a14b-7a01dadb7900" />
+
+```r
+diamonds %>% arrange(cut, desc(price))
+
+```
+
+<img width="1088" height="198" alt="image" src="https://github.com/user-attachments/assets/f47e54c2-2509-44ff-b1fa-a99879fec041" />
+
+```r
+diamonds %>% summarise(mean_price = mean(price))
+
+```
+
+<img width="414" height="100" alt="image" src="https://github.com/user-attachments/assets/11e8ef01-2166-41e6-a2c1-767dcbb45653" />
+
+
+```r
+diamonds %>%
+  summarise(
+    mean_price = mean(price),
+    max_carat = max(carat)
+  )
+
+```
+<img width="1158" height="232" alt="image" src="https://github.com/user-attachments/assets/fd5b067a-e841-4fce-bc15-0ae56908f396" />
+
+
+```r
+diamonds %>%
+  group_by(color) %>%
+  summarise(mean_price = mean(price))
+
+```
+
+<img width="478" height="102" alt="image" src="https://github.com/user-attachments/assets/9327c30e-5386-4b3d-aab7-32f1f4607c3e" />
+
+```r
+diamonds %>%
+  group_by(color, cut) %>%
+  summarise(mean_price = mean(price))
+
+```
+
+<img width="414" height="88" alt="image" src="https://github.com/user-attachments/assets/18c2c4d0-965d-4b6c-a9cc-4e3084d42799" />
+
+```r
+diamonds %>%
+  group_by(color) %>%
+  summarise(mean_price = mean(price)) %>%
+  arrange(desc(mean_price))
+
+```
+<img width="1330" height="192" alt="image" src="https://github.com/user-attachments/assets/53e409ca-faa8-467c-ab47-4260c622ad14" />
+
+```r
+diamonds %>%
+  filter(carat > 1) %>%
+  mutate(ppc = price / carat) %>%
+  group_by(cut) %>%
+  summarise(mean_ppc = mean(ppc)) %>%
+  arrange(desc(mean_ppc))
+
+```
+
+<img width="1250" height="820" alt="image" src="https://github.com/user-attachments/assets/882c1de5-4490-4c05-9590-c8dccb67ab5f" />
+
+
+```r
+diamonds %>%
+  filter(cut == "Premium", carat >= 2) %>%
+  select(carat, cut, price)
+
+```
+
+<img width="712" height="170" alt="image" src="https://github.com/user-attachments/assets/22a54ce4-e2bd-4d06-b593-5bbb21b34cc5" />
+
+```r
+diamonds %>%
+  mutate(ppg = price / carat) %>%
+  head()
+
+```
+
+<img width="662" height="204" alt="image" src="https://github.com/user-attachments/assets/80461e27-5ffc-41da-b7e0-8927fb923475" />
+
+
+```r
+diamonds %>%
+  group_by(color) %>%
+  summarise(median_price = median(price))
+
+```
+
