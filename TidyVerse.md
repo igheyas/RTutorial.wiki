@@ -541,3 +541,34 @@ diamonds %>% filter(!color %in% c("D", "E"))
 <img width="1266" height="1080" alt="image" src="https://github.com/user-attachments/assets/9909a228-57a5-4d01-abde-f2b30f15bbbe" />
 
 <img width="1238" height="1028" alt="image" src="https://github.com/user-attachments/assets/49eee8bb-c89f-47fc-b444-a21f8b74f0b4" />
+
+<img width="1444" height="776" alt="image" src="https://github.com/user-attachments/assets/83222f02-8cd0-4a8f-afe6-465f290d22b9" />
+
+<img width="1576" height="618" alt="image" src="https://github.com/user-attachments/assets/7317fcb8-169a-4301-abe7-99b180eccd2d" />
+
+```r
+library(tibble)
+students <- tibble(
+  name = c("A", "B"),
+  math = c(80, 85),
+  english = c(70, 60)
+)
+
+View(students)
+```
+
+<img width="562" height="212" alt="image" src="https://github.com/user-attachments/assets/44c2dcdd-9a05-4a02-a4a4-a9b34fcfdc64" />
+
+<img width="994" height="770" alt="image" src="https://github.com/user-attachments/assets/ee0c71d1-7885-49d6-ba39-2a6e694c1952" />
+
+<img width="1316" height="928" alt="image" src="https://github.com/user-attachments/assets/bdb42880-a1f5-4cfc-b7aa-227fff3009e5" />
+
+<img width="1332" height="1002" alt="image" src="https://github.com/user-attachments/assets/45a08778-1332-4185-a9e2-e6d93460f3b6" />
+
+<img width="1398" height="558" alt="image" src="https://github.com/user-attachments/assets/11cefc5f-3fec-4863-b2a1-d09a6790ac25" />
+
+<img width="1320" height="810" alt="image" src="https://github.com/user-attachments/assets/92d6d90a-2121-4329-877f-7f9186ba49b4" />
+
+<img width="1506" height="994" alt="image" src="https://github.com/user-attachments/assets/e54508c8-d3b6-4e89-a9e4-260ac90d949e" />
+
+<img width="1460" height="970" alt="image" src="https://github.com/user-attachments/assets/5b7db4a3-4611-40e0-b156-7f99271c25ad" />
