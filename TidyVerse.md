@@ -572,3 +572,12 @@ View(students)
 <img width="1506" height="994" alt="image" src="https://github.com/user-attachments/assets/e54508c8-d3b6-4e89-a9e4-260ac90d949e" />
 
 <img width="1460" height="970" alt="image" src="https://github.com/user-attachments/assets/5b7db4a3-4611-40e0-b156-7f99271c25ad" />
+<img width="1290" height="856" alt="image" src="https://github.com/user-attachments/assets/5eee8d5f-d7e2-499a-a9a3-a8388aaf832c" />
+<img width="1396" height="1014" alt="image" src="https://github.com/user-attachments/assets/e3eddbc1-c430-44ad-b1cd-e0b2b0547650" />
+<img width="1380" height="966" alt="image" src="https://github.com/user-attachments/assets/26890edb-11aa-4880-aa0e-c5b5216a760c" />
+<img width="1378" height="856" alt="image" src="https://github.com/user-attachments/assets/97f0d92e-a7f3-4745-915b-02aa887dbf23" />
+<img width="950" height="624" alt="image" src="https://github.com/user-attachments/assets/7536fb58-58e3-4d53-aa6e-2763455431a6" />
+<img width="1146" height="1080" alt="image" src="https://github.com/user-attachments/assets/1cc36857-d809-4fc8-8a3c-440079db367b" />
+<img width="1128" height="696" alt="image" src="https://github.com/user-attachments/assets/323f19dc-f5a9-4213-b2ce-c1768a6dbeba" />
+<img width="994" height="756" alt="image" src="https://github.com/user-attachments/assets/93e94f4d-d726-49a1-a5f0-79d7a576f487" />
+<img width="1162" height="454" alt="image" src="https://github.com/user-attachments/assets/a7399fc6-2e7c-4e15-b761-b267651ac28c" />
