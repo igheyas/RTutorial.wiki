@@ -31,3 +31,29 @@ df %>% get_dupes(name)
 ```
 
 <img width="964" height="320" alt="image" src="https://github.com/user-attachments/assets/6dbd303c-fdbe-4163-b42e-0360aa088f60" />
+
+```r
+table(df$gender)
+
+```
+
+<img width="360" height="94" alt="image" src="https://github.com/user-attachments/assets/7f83281e-a689-45bc-94f0-a283f2b68007" />
+
+```r
+df %>% tabyl(gender)
+
+```
+<img width="1554" height="616" alt="image" src="https://github.com/user-attachments/assets/d2249851-31e4-489f-93dc-ce6434e131b1" />
+
+```r
+df %>% 
+  tabyl(gender) %>%
+  adorn_percentages("col") %>%
+  adorn_rounding(2) %>%
+  adorn_totals("row")
+
+```
+
+<img width="1290" height="790" alt="image" src="https://github.com/user-attachments/assets/a1fa55c5-783d-40e3-b556-437d7657504e" />
+
+<img width="1034" height="410" alt="image" src="https://github.com/user-attachments/assets/26adeab7-d0dc-4376-99c1-7973750a44ef" />
