@@ -71,7 +71,6 @@ df <- janitor::clean_names(df)
 
 ```r
 df <- read_excel("employee.xlsx")
-
 ```
 
 <img width="574" height="198" alt="image" src="https://github.com/user-attachments/assets/b3621fa8-d81d-4020-a10b-1019f434297a" />
@@ -102,7 +101,6 @@ df <- janitor::clean_names(df)
 
 ```r
 employee_data <- read_excel("employees.xlsx")
-
 ```
 
 <img width="510" height="100" alt="image" src="https://github.com/user-attachments/assets/8e74469e-ce08-4915-ade9-ceca1ad22d3d" />
