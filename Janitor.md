@@ -97,3 +97,16 @@ df <- janitor::clean_names(df)
 
 ```
 <img width="1262" height="656" alt="image" src="https://github.com/user-attachments/assets/81a7eb55-7873-438f-be2b-e38f987318d2" />
+
+```r
+employee_data <- read_excel("employees.xlsx")
+
+```
+
+<img width="448" height="118" alt="image" src="https://github.com/user-attachments/assets/625f2e23-621d-48ee-944e-c4c10a95ea95" />
+
+```r
+employee_data <- janitor::clean_names(employee_data)
+
+```
+<img width="1244" height="488" alt="image" src="https://github.com/user-attachments/assets/88cf3c88-771c-4daf-8513-e7675cdfc3f6" />
