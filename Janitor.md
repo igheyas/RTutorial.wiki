@@ -24,3 +24,10 @@ df %>% remove_empty("cols")
 ```
 
 <img width="816" height="124" alt="image" src="https://github.com/user-attachments/assets/523e36d4-c4af-4af8-921a-04cf4153fb5b" />
+
+```r
+df %>% get_dupes(name)
+
+```
+
+<img width="964" height="320" alt="image" src="https://github.com/user-attachments/assets/6dbd303c-fdbe-4163-b42e-0360aa088f60" />
