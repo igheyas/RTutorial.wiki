@@ -18,9 +18,9 @@ df <- janitor::clean_names(df)
 <img width="1332" height="286" alt="image" src="https://github.com/user-attachments/assets/3660c96d-3a3d-4351-86f0-c109d75e3560" />
 
 
-````r
+```r
 df %>% remove_empty("rows")
 df %>% remove_empty("cols")
 ```
 
-<
+<img width="816" height="124" alt="image" src="https://github.com/user-attachments/assets/523e36d4-c4af-4af8-921a-04cf4153fb5b" />
