@@ -41,3 +41,31 @@ weekday <- wday(x, label = TRUE)  # Mon, Tue, Wed...
 ```
 
 <img width="860" height="160" alt="image" src="https://github.com/user-attachments/assets/f8240ad9-8cb5-4e0a-b60e-47e38773e9b0" />
+
+<img width="534" height="118" alt="image" src="https://github.com/user-attachments/assets/5f205f2c-fa71-4a28-9934-89705288fac1" />
+
+```r
+time <- ymd_hms("2024-01-10 14:35:20")
+hour(time)
+minute(time)
+second(time)
+
+```
+
+<img width="800" height="126" alt="image" src="https://github.com/user-attachments/assets/c44fef5b-ef7b-4e76-892e-133048e43763" />
+
+```r
+x + days(10)
+x - weeks(3)
+x + months(2)
+
+```
+
+<img width="780" height="160" alt="image" src="https://github.com/user-attachments/assets/ac5af62d-bfe1-4be5-a9b3-c19de8d615ec" />
+
+```r
+floor_date(x, "month")   # start of month
+ceiling_date(x, "week")  # start of next week
+round_date(x, "hour")    # nearest hour
+
+```
