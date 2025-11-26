@@ -21,7 +21,6 @@ df <- janitor::clean_names(df)
 ````r
 df %>% remove_empty("rows")
 df %>% remove_empty("cols")
-
 ```
 
 <img width="900" height="170" alt="image" src="https://github.com/user-attachments/assets/30971e73-6dc1-482e-857f-6200c64466c6" />
