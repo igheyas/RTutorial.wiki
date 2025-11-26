@@ -57,3 +57,43 @@ df %>%
 <img width="1290" height="790" alt="image" src="https://github.com/user-attachments/assets/a1fa55c5-783d-40e3-b556-437d7657504e" />
 
 <img width="1034" height="410" alt="image" src="https://github.com/user-attachments/assets/26adeab7-d0dc-4376-99c1-7973750a44ef" />
+
+
+<img width="1128" height="150" alt="image" src="https://github.com/user-attachments/assets/a61b325c-0266-4f6f-a267-634d3ef80e8c" />
+
+```r
+df <- janitor::clean_names(df)
+
+```
+
+<img width="1170" height="896" alt="image" src="https://github.com/user-attachments/assets/5ab1e4db-0d12-466c-bdff-c4af83f7c612" />
+
+```r
+df <- read_excel("employee.xlsx")
+
+```
+
+<img width="572" height="186" alt="image" src="https://github.com/user-attachments/assets/4f7bb632-de6d-435a-bac0-1befbce082f2" />
+
+```r
+df <- janitor::clean_names(df)
+
+```
+
+<img width="1492" height="468" alt="image" src="https://github.com/user-attachments/assets/e40c8c38-d21c-454d-ad41-996757fe97ca" />
+
+```r
+df <- tibble(
+  "Employee Name" = c("Alice", "Bob"),
+  "Total Sales (£)" = c(2000, 3500)
+)
+
+```
+
+<img width="554" height="142" alt="image" src="https://github.com/user-attachments/assets/7b684195-e6b7-466a-9201-b1108cd5dfaf" />
+
+```r
+df <- janitor::clean_names(df)
+
+```
+<img width="1262" height="656" alt="image" src="https://github.com/user-attachments/assets/81a7eb55-7873-438f-be2b-e38f987318d2" />
