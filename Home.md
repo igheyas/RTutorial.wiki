@@ -11,3 +11,5 @@ content
 
 5)[Targets](https://github.com/igheyas/RTutorial/wiki/Targets)
 
+6) [renv](https://github.com/igheyas/RTutorial/wiki/renv)
+
