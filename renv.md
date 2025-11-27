@@ -290,6 +290,9 @@ But we can't load it after initialising renv:
 
 <img width="2432" height="1168" alt="image" src="https://github.com/user-attachments/assets/4f61939a-ceca-40e5-9d99-ba0f5a6bc818" />
 
-So before initialising renv we installed lubridate so we could load it. But after initialising renv--the system will only load those packages that are installed after initialising renv with its facilities.
+So before initialising renv we installed lubridate so we could load it. But after initialising renv--the system will only load those packages that are installed after initialising renv with its facilities that is using renv.install:
 
-Time:5:07
+<img width="1228" height="458" alt="image" src="https://github.com/user-attachments/assets/aa5d7fcf-4760-4a0d-bceb-3c80962b572b" />
+Now once we install the package, if we want it to record in lock file we have to snapshot command. Otherwise it will load but you will see it in lock file.
+
+Time:6:07
