@@ -33,8 +33,7 @@ Restore on another machine:
 renv::restore()
 ```
 
-do I need to create new project to use renv--give step step instruction
-ChatGPT said:
+do I need to create new project to use renv--give step step instruction?
 
 Short answer:
 
@@ -204,6 +203,10 @@ renv::status()
 ```
 <img width="1286" height="580" alt="image" src="https://github.com/user-attachments/assets/878190d0-660b-4a37-aa6e-4af9031e9f11" />
 
+Finding renv.lock file:
+
+<img width="1454" height="970" alt="image" src="https://github.com/user-attachments/assets/48d631e5-fbc6-43c5-852a-c1d6af4bbf8f" />
+
 ----
 Source: https://www.youtube.com/watch?v=Oen9xhEh8PY
 
@@ -269,4 +272,24 @@ These are nothing but a list of packages and their dependencies you need to use.
 
 You could do it in a text file or a JSON file.
 
-Time:4:00
+Now what will happen if we want to load undocumented package say lubridate:
+
+```r
+library(lubridate)
+```
+
+This will give error message:
+
+<img width="2130" height="1136" alt="image" src="https://github.com/user-attachments/assets/9fe4289e-2481-4d10-ac03-6c6e4b4dc888" />
+
+If you remember we successfully loaded lubridate before initialising renv:
+
+<img width="938" height="452" alt="image" src="https://github.com/user-attachments/assets/9ba65faa-1043-4d71-9e11-e0bfff7d56bb" />
+
+But we can't load it after initialising renv:
+
+<img width="2432" height="1168" alt="image" src="https://github.com/user-attachments/assets/4f61939a-ceca-40e5-9d99-ba0f5a6bc818" />
+
+So before initialising renv we installed lubridate so we could load it. But after initialising renv--the system will only load those packages that are installed after initialising renv with its facilities.
+
+Time:5:07
