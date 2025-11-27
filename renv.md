@@ -295,4 +295,9 @@ So before initialising renv we installed lubridate so we could load it. But afte
 <img width="1228" height="458" alt="image" src="https://github.com/user-attachments/assets/aa5d7fcf-4760-4a0d-bceb-3c80962b572b" />
 Now once we install the package, if we want it to record in lock file we have to snapshot command. Otherwise it will load but you will see it in lock file.
 
+So renv package is very important when we clone the project--it says what packages to install. If we do not clone the package we can call restore function to restore the packages mentioned in the lock file.
+
+See inside renv directory, there is a library folder with all the libraries installed for this package
+<img width="2354" height="1248" alt="image" src="https://github.com/user-attachments/assets/cd8db514-92e1-4e63-97f7-cf8a79282020" />
+ if we delete the library folder, then restore function will install all the required packages based on the lock file.
 Time:6:07
