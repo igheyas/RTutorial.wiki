@@ -33,4 +33,60 @@ The above two scenarios are the problems of workflow management:
 
 <img width="1380" height="622" alt="image" src="https://github.com/user-attachments/assets/b8e48265-2ffb-476f-9f8a-5aaec94ff86e" />
 
-Time:9:24
+<img width="1952" height="1182" alt="image" src="https://github.com/user-attachments/assets/17f8267f-dad3-4b87-b71a-51d4c5161cc3" />
+
+So what's happen we do not say target which script should be run after which script or which script should be run in parallel--it learns it from how you run the scripts. Python also have similar package like target.
+Target package is scalable meaning it can be run for complex project, for simple project.
+
+here is an example of dependency graph here:
+
+<img width="1280" height="476" alt="image" src="https://github.com/user-attachments/assets/ee3f7718-6678-46c5-8b22-cc83b5f9a005" />
+
+<img width="1792" height="860" alt="image" src="https://github.com/user-attachments/assets/32486989-e5aa-4b9f-8376-06b0afa427c4" />
+
+The best way to learn is through demonstration. Install the demo project using the following code:
+
+<img width="1818" height="600" alt="image" src="https://github.com/user-attachments/assets/6e99671f-7f8f-49d3-91fc-94a2ba4b5ce1" />
+
+After installation, a new R-script will be opened up which looks as follow:
+
+<img width="2122" height="1264" alt="image" src="https://github.com/user-attachments/assets/2421b73e-3e36-45eb-becc-01ab336113c0" />
+The above is what this demo project looks line. In right bottom-hand bin, there is a dataset (csv file).
+
+In R folder, there are two R scripts in which there are functions:
+<img width="856" height="554" alt="image" src="https://github.com/user-attachments/assets/157d6da0-b5c8-42f2-b21f-0cd3a5f46df9" />
+We can also see Tidyverse, janiter package.
+The following might be the workflows:
+
+<img width="1042" height="724" alt="image" src="https://github.com/user-attachments/assets/95c70a74-cbca-47ec-b071-e9868ae846e3" />
+
+It might look slightly different than your typical anlysis project.
+
+At the top, we see tidyverse and janiter packages are loaded:
+<img width="1154" height="780" alt="image" src="https://github.com/user-attachments/assets/11a51826-2de2-42e0-b27b-d6f4cb93a1a1" />
+
+then we have data file
+
+<img width="1110" height="160" alt="image" src="https://github.com/user-attachments/assets/e360eb9c-ef7e-477f-b5cc-6a6d82d99be0" />
+
+Then get_data function:
+
+<img width="1206" height="618" alt="image" src="https://github.com/user-attachments/assets/54637abc-d47d-4b78-8c96-884f4e8e0369" />
+
+so it takes a data file and then does some data wrangling tasks. So if we run that by typing get_data(file)--inside the parenthesis you need to give the full file path---if we run that, we get the following:
+<img width="1204" height="436" alt="image" src="https://github.com/user-attachments/assets/4487e10b-0786-40ea-8845-07dc8c77e20f" />
+
+we can store them as:
+
+<img width="468" height="110" alt="image" src="https://github.com/user-attachments/assets/78e4467a-a545-486f-acb6-20bb8a67228d" />
+
+Then in this fit_model script has functions --again a little different. 
+If you see it carefully, it takes some data and fits some linear model.
+
+<img width="1164" height="420" alt="image" src="https://github.com/user-attachments/assets/1386809e-5d68-46f7-b235-4dafdd0525e0" />
+
+See it has some linear regression function:
+
+<img width="914" height="82" alt="image" src="https://github.com/user-attachments/assets/33ade9f6-a40e-4299-a553-2b4a1373104f" />
+
+Time:15:12
