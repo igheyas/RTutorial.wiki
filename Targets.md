@@ -130,6 +130,9 @@ tar_read(summary_output)
 
 <img width="1642" height="452" alt="image" src="https://github.com/user-attachments/assets/fcf47888-d5db-4a1b-a12f-381ed67159f8" />
 
+<img width="940" height="250" alt="image" src="https://github.com/user-attachments/assets/f329a450-7963-4366-a0e4-107094af5767" />
+
+
 ✔ What You Should Learn Next (to be practitioner-level)
 
 These topics are essential for the OPSS detriment model:
@@ -168,3 +171,9 @@ Parallel execution (if needed).
 <img width="1532" height="1072" alt="image" src="https://github.com/user-attachments/assets/33db2078-e4cc-44c2-a033-3e4d218123a3" />
 <img width="1320" height="420" alt="image" src="https://github.com/user-attachments/assets/3288fb9f-23e4-4d11-bb8e-e96f1491e1af" />
 
+<img width="940" height="250" alt="image" src="https://github.com/user-attachments/assets/7e9154fd-c2df-49c4-9af4-365388e4ab7d" />
+
+```r
+tar_target(name, command)
+
+```
