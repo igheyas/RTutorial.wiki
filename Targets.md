@@ -85,8 +85,19 @@ If you see it carefully, it takes some data and fits some linear model.
 
 <img width="1164" height="420" alt="image" src="https://github.com/user-attachments/assets/1386809e-5d68-46f7-b235-4dafdd0525e0" />
 
-See it has some linear regression function with features body mass, sex etc:
+See it has some linear regression function with features body mass, sex and the interaction between body mass and sex:
 
 <img width="914" height="82" alt="image" src="https://github.com/user-attachments/assets/33ade9f6-a40e-4299-a553-2b4a1373104f" />
 
-Time:15:12
+In addition there is another linear model without any interaction terms:
+<img width="964" height="320" alt="image" src="https://github.com/user-attachments/assets/58d0cd83-c28f-4cc9-b965-e6dbe3254757" />
+
+Now we load ft_lm_full function
+<img width="514" height="182" alt="image" src="https://github.com/user-attachments/assets/18ac7dbc-5600-4753-ace9-e95d5e385bfa" />
+
+Then we save it as m1 and ask for summary:
+<img width="492" height="172" alt="image" src="https://github.com/user-attachments/assets/a857608c-0652-48ec-a006-58d3673da37f" />
+
+So this is our R code without the target package.
+
+Time:15:37
