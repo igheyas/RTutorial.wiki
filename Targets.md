@@ -85,7 +85,7 @@ If you see it carefully, it takes some data and fits some linear model.
 
 <img width="1164" height="420" alt="image" src="https://github.com/user-attachments/assets/1386809e-5d68-46f7-b235-4dafdd0525e0" />
 
-See it has some linear regression function:
+See it has some linear regression function with features body mass, sex etc:
 
 <img width="914" height="82" alt="image" src="https://github.com/user-attachments/assets/33ade9f6-a40e-4299-a553-2b4a1373104f" />
 
