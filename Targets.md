@@ -99,5 +99,31 @@ Then we save it as m1 and ask for summary:
 <img width="492" height="172" alt="image" src="https://github.com/user-attachments/assets/a857608c-0652-48ec-a006-58d3673da37f" />
 
 So this is our R code without the target package.
+Now I will show what it likes using target package.
+
+<img width="584" height="216" alt="image" src="https://github.com/user-attachments/assets/f2900ffc-dccd-46f7-be27-f037cdc74472" />
+
+So we first load target package:
+library(targets)
+
+<img width="584" height="216" alt="image" src="https://github.com/user-attachments/assets/dd0a1034-0af6-4680-a66d-1607a091c7f7" />
+
+<img width="1712" height="886" alt="image" src="https://github.com/user-attachments/assets/487de864-a9db-4b30-93cb-cb343af9804c" />
+
+<img width="1348" height="1098" alt="image" src="https://github.com/user-attachments/assets/a115bd57-1489-4feb-a5eb-f184250485fb" />
+
+<img width="1420" height="888" alt="image" src="https://github.com/user-attachments/assets/38f09a88-e8b1-416e-b1e6-a1af70ce7d0b" />
+
+<img width="1238" height="908" alt="image" src="https://github.com/user-attachments/assets/cc75c10c-377e-4678-97d5-2b9f1071a8fb" />
+
+<img width="1388" height="762" alt="image" src="https://github.com/user-attachments/assets/7c1601ca-eb5f-4f33-b09f-2cadc45abc10" />
+
+```r
+install.packages("usethis")
+library(usethis)
+use_targets()
+
+```
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/25d4d9e2-c8c6-41ed-aa21-a1c088d9e8be" />
 
 Time:15:37
