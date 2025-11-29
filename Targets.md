@@ -126,4 +126,9 @@ use_targets()
 ```
 <img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/25d4d9e2-c8c6-41ed-aa21-a1c088d9e8be" />
 
-Time:15:37
+# Back to tutorial
+It has created three files:
+
+<img width="582" height="248" alt="image" src="https://github.com/user-attachments/assets/b2d66cb1-8b1b-4055-8389-9971058b0f18" />
+
+Time:16:06
