@@ -131,4 +131,23 @@ It has created three files:
 
 <img width="582" height="248" alt="image" src="https://github.com/user-attachments/assets/b2d66cb1-8b1b-4055-8389-9971058b0f18" />
 
-Time:16:06
+Then it needs to follow the following steps:
+
+<img width="856" height="560" alt="image" src="https://github.com/user-attachments/assets/79d96d00-8cba-4eda-9f30-de085aac682a" />
+Now we need to put our requirement in the created template by use_targets.
+First needs to load targets library. 
+
+Then sets some targets options including what packages are required to run the codes.
+
+In this case these are the tidyverse package, Janitor package. 
+
+<img width="954" height="254" alt="image" src="https://github.com/user-attachments/assets/ba8dbe5e-5a87-4550-bd6b-a81e9adfa5bf" />
+
+Then we have parallel computing option--we leave it as it is.
+
+Then we have tar_source
+
+<img width="776" height="76" alt="image" src="https://github.com/user-attachments/assets/ea53a432-e0a8-45bb-899f-1ea4a61b6ff8" />
+
+
+Time:17:26
