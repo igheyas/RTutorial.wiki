@@ -225,4 +225,24 @@ tar_make()
 
 <img width="1662" height="824" alt="image" src="https://github.com/user-attachments/assets/35b123fd-eb93-41e4-971b-01230b0e8bd9" />
 
+Then define target which is like a step:
+
+<img width="750" height="110" alt="image" src="https://github.com/user-attachments/assets/3163f35e-af07-4a17-84fc-42351431d937" />
+
+First we define datafile
+
+<img width="1546" height="752" alt="image" src="https://github.com/user-attachments/assets/d7751a74-8570-4049-b1b0-69567e8215f9" />
+<img width="1680" height="664" alt="image" src="https://github.com/user-attachments/assets/6916fb79-1001-44a6-801f-fe0cf1e7c6b3" />
+<img width="1596" height="550" alt="image" src="https://github.com/user-attachments/assets/48313f10-238a-4268-a7e4-d8d81dbde460" />
+
+<img width="1924" height="1006" alt="image" src="https://github.com/user-attachments/assets/e4da8085-e3e6-40e3-b202-a05c8250386a" />
+
+<img width="1812" height="732" alt="image" src="https://github.com/user-attachments/assets/d4f826b3-0116-4e08-8676-fd2b11c69c5b" />
+
+<img width="1442" height="646" alt="image" src="https://github.com/user-attachments/assets/c5aa59fc-84e9-4391-adc4-66caadb2d24c" />
+
+<img width="1472" height="786" alt="image" src="https://github.com/user-attachments/assets/f0c69de9-1b8e-42e4-8231-b431efc85a18" />
+
+<img width="1648" height="636" alt="image" src="https://github.com/user-attachments/assets/28107c5a-514d-47a7-afec-699d982d213d" />
+
 Time:18:04
