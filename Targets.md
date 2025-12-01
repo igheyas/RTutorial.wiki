@@ -149,5 +149,80 @@ Then we have tar_source
 
 <img width="776" height="76" alt="image" src="https://github.com/user-attachments/assets/ea53a432-e0a8-45bb-899f-1ea4a61b6ff8" />
 
+We need to install Janitor and Tidyverse. We don't need to do anything with the following lines:
+
+<img width="904" height="184" alt="image" src="https://github.com/user-attachments/assets/dea243a8-2239-456d-b8e8-839ae12a5864" />
+
+Leave them alone at the moment. I am just explaining the automatically generated codes. 
+
+<img width="756" height="146" alt="image" src="https://github.com/user-attachments/assets/0b34fcd1-ec20-4e89-91e9-46f6a91a8aeb" />
+
+tar_source function is going to load all the R 
+
+<img width="1650" height="756" alt="image" src="https://github.com/user-attachments/assets/d229bb70-53c1-4ae7-b4ea-92f4a2967834" />
+
+<img width="1712" height="854" alt="image" src="https://github.com/user-attachments/assets/cf88374f-d036-43e3-a7f2-5387171d9c38" />
+
+<img width="992" height="270" alt="image" src="https://github.com/user-attachments/assets/d4607cf4-b0c7-45d9-9695-8a85a2086671" />
+
+```r
+project/
+   _targets.R
+   R/
+      load_data.R
+      clean_data.R
+      model_estimation.R
+
+```
+<img width="472" height="132" alt="image" src="https://github.com/user-attachments/assets/1f25feee-2027-4fcb-a8fe-a347bcbaffbc" />
+
+```r
+library(targets)
+tar_option_set(packages = "tidyverse")
+
+# Load all R files inside the R/ directory
+tar_source("R")
+
+list(
+  tar_target(raw, load_data()),
+  tar_target(clean, clean_data(raw)),
+  tar_target(model, model_estimation(clean))
+)
+
+```
+<img width="724" height="232" alt="image" src="https://github.com/user-attachments/assets/38e5374c-a918-4cff-b1d8-88882efe1c28" />
+
+```r
+clean_iris <- function(data) {
+  data[data$Species != "setosa", ]
+}
+
+model_iris <- function(data) {
+  lm(Sepal.Length ~ Sepal.Width + Petal.Length, data = data)
+}
+
+```
+<img width="420" height="142" alt="image" src="https://github.com/user-attachments/assets/97946a54-0137-4694-9c71-26c755136481" />
+
+```r
+library(targets)
+
+tar_source("R")   # Load all helper functions automatically
+
+list(
+  tar_target(data, iris),
+  tar_target(clean, clean_iris(data)),
+  tar_target(model, model_iris(clean))
+)
+
+```
+<img width="448" height="106" alt="image" src="https://github.com/user-attachments/assets/2d2ef1eb-bc7a-40fa-b58e-3ce34da1209c" />
+
+```r
+tar_make()
+
+```
+
+<img width="1662" height="824" alt="image" src="https://github.com/user-attachments/assets/35b123fd-eb93-41e4-971b-01230b0e8bd9" />
 
 Time:17:26
