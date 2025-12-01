@@ -245,4 +245,9 @@ First we define datafile
 
 <img width="1648" height="636" alt="image" src="https://github.com/user-attachments/assets/28107c5a-514d-47a7-afec-699d982d213d" />
 
+<img width="1730" height="842" alt="image" src="https://github.com/user-attachments/assets/9289bc3c-b377-419e-bd67-151a1612006a" />
+
+<img width="1276" height="890" alt="image" src="https://github.com/user-attachments/assets/a6120648-706c-4142-bd5e-00e983d9805b" />
+<img width="1434" height="766" alt="image" src="https://github.com/user-attachments/assets/dedcb7e7-6ff5-437a-9d8b-3953fe2adf50" />
+
 Time:18:04
