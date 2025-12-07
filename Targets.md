@@ -254,5 +254,71 @@ Now all our function is listed here in the target:
 
 <img width="912" height="228" alt="image" src="https://github.com/user-attachments/assets/1c7b790b-81d5-4d3b-bed8-b306834c13ad" />
 
+<img width="1638" height="278" alt="image" src="https://github.com/user-attachments/assets/542943c9-8c99-4102-9784-d7736e47b732" />
+
+```r
+list(
+  tar_target(file, "data/penguins_raw.csv", format = "file"),
+  tar_target(data, get_data(file)),
+  tar_target(lm_full,  fit_lm_full(data)),
+  tar_target(lm_noint, fit_lm_noint(data))
+)
+
+```
+
+<img width="664" height="166" alt="image" src="https://github.com/user-attachments/assets/24f1e6cd-3c03-45a2-a7e8-e642e7ad8af0" />
+
+```r
+tar_target(data, get_data(file)),
+
+```
+
+<img width="1390" height="376" alt="image" src="https://github.com/user-attachments/assets/a388cc0e-c936-4ff5-9825-13bebb42445a" />
+
+```r
+tar_target(file, "data/penguins_raw.csv", format = "file")
+
+```
+
+<img width="1478" height="196" alt="image" src="https://github.com/user-attachments/assets/21d46bf3-c0ba-435d-bbf0-0507bbdaa17b" />
+
+```r
+get_data <- function(path) {
+  readr::read_csv(path)
+}
+
+```
+
+<img width="1534" height="504" alt="image" src="https://github.com/user-attachments/assets/e0cf26e6-879f-407d-8743-5c4f50f70750" />
+
+```r
+tar_target(lm_noint, fit_lm_noint(data))
+
+```
+
+<img width="1528" height="364" alt="image" src="https://github.com/user-attachments/assets/bba71893-2f88-4729-98d5-8a92ce1c5a0f" />
+
+
+```r
+fit_lm_noint <- function(df) {
+  lm(body_mass_g ~ bill_length_mm + bill_depth_mm + flipper_length_mm - 1,
+     data = df)
+}
+
+```
+
+<img width="1642" height="822" alt="image" src="https://github.com/user-attachments/assets/f1ec7420-4c38-48f1-841e-8e4bee82519f" />
+
+<img width="1476" height="964" alt="image" src="https://github.com/user-attachments/assets/9a5d89ce-bd2e-4734-9e9c-325e89f3db53" />
+
+<img width="1448" height="764" alt="image" src="https://github.com/user-attachments/assets/d75b2c5e-264d-4ebd-a1d4-7ecd77fb42b2" />
+
+<img width="1378" height="1052" alt="image" src="https://github.com/user-attachments/assets/f5cd7af0-8693-491b-9535-7ba6cbc2d316" />
+
+<img width="1588" height="786" alt="image" src="https://github.com/user-attachments/assets/46d78537-84e5-4a74-94cf-54a402405bba" />
+
+<img width="1306" height="912" alt="image" src="https://github.com/user-attachments/assets/59e57621-a9fc-4a44-a6fa-0ad714ad6857" />
+
+<img width="1692" height="508" alt="image" src="https://github.com/user-attachments/assets/48a04565-052c-434e-9372-662c222e76f6" />
 
 Time:20:52
