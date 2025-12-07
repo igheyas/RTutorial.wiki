@@ -321,4 +321,14 @@ fit_lm_noint <- function(df) {
 
 <img width="1692" height="508" alt="image" src="https://github.com/user-attachments/assets/48a04565-052c-434e-9372-662c222e76f6" />
 
-Time:20:52
+<img width="1974" height="670" alt="image" src="https://github.com/user-attachments/assets/c9204f27-05c8-444e-892c-59f58ea6b6f7" />
+
+The following graph shows how steps and functions are related. Here functions are triangles and steps (called tragets) are circles. So these finds out relationships between steps and functions based on the code you written, not based on the order you use in the code. For example if I write one function befor another as below. still the dependency will be the same:
+
+<img width="2004" height="602" alt="image" src="https://github.com/user-attachments/assets/589b7c66-f894-4521-a33f-5ef5f64cdca4" />
+ If we run tar undersore make, it will run all those targets:
+
+<img width="1048" height="544" alt="image" src="https://github.com/user-attachments/assets/152c2ef1-e47c-48de-bdba-c9dbeeaa3e23" />
+
+
+Time:23:31
