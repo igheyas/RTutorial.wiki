@@ -330,5 +330,16 @@ The following graph shows how steps and functions are related. Here functions ar
 
 <img width="1048" height="544" alt="image" src="https://github.com/user-attachments/assets/152c2ef1-e47c-48de-bdba-c9dbeeaa3e23" />
 
+What happen if I change something, let's say I changed something about data wrangling ...let's just comment this line out, what will happen:
 
-Time:23:31
+<img width="922" height="306" alt="image" src="https://github.com/user-attachments/assets/806302b7-f9ed-496f-9a94-1808172b7b3f" />
+ If we run tar_make, it will automatically detect that that step is out of date. Since that function/step is out of date, all downstream functions/steps are also out of date. 
+So now if we run tar_make if will skip the outdated target and run other targets. 
+<img width="1720" height="1008" alt="image" src="https://github.com/user-attachments/assets/a2e97625-10de-41a7-9692-badc34c404ae" />
+<img width="1966" height="1036" alt="image" src="https://github.com/user-attachments/assets/9f216a78-9ccf-4e3d-ba6f-d603e146b1c7" />
+In the graph sky colours are out of dated functions or steps. So if the commented out function/step is outdated--all other function/steps that required outdated function are also dated and all downstream functions are also outdated.
+Now let's see another example, if we add a new variable in the following model:
+<img width="780" height="608" alt="image" src="https://github.com/user-attachments/assets/ef25d1a2-3914-4dcd-a069-c6314344aeb5" />
+The same thing will happen it will skip the outdated one. So the benefit is it will skip the stumbling blocks--so it is super useful for those two situations I described earlier: 1) track all relationships automatically and it will only take care of running the steps/functions that needs to be rerun.
+
+Time:26:07
